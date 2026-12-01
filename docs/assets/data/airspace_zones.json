@@ -1870,14 +1870,14 @@
 "radiusNm": 5.0,
 "class": "G",
 "lower": "SFC",
-"upper": "2000 FT",
+"upper": "FL130",
 "unit": "Ozamis Radio",
 "freq": "124.100"
 },
 {
 "icao": "RPMP",
 "name": "Pagadian",
-"type": "AAZ",
+"type": "ATZ",
 "typeName": "Aerodrome Advisory Zone",
 "geom": "circle",
 "center": [
@@ -1885,10 +1885,10 @@
 123.45994
 ],
 "radiusNm": 5.0,
-"class": "G",
+"class": "B",
 "lower": "SFC",
 "upper": "2000 FT",
-"unit": "Pagadian Radio",
+"unit": "Pagadian Tower",
 "freq": "122.000"
 },
 {

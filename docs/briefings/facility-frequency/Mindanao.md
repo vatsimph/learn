@@ -37,7 +37,7 @@
 ## RPMP - Pagadian Airport
 | Callsign | Position | Frequency |
 | --- | --- | --- |
-| **RPMP_R_TWR** | Pagadian Radio | 122.000 MHz |
+| **RPMP_TWR** | Pagadian Radio | 122.000 MHz |
 
 ## RPMR - Tambler—General Santos City International Airport
 | Callsign | Position | Frequency |
