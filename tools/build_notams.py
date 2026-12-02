@@ -12,7 +12,9 @@ Output: docs/assets/data/notams.json
 
 Re-run to refresh:  venv/bin/python tools/build_notams.py
 (add --full to re-fetch every NOTAM's detail page instead of reusing the
-previous snapshot). CI runs this on a schedule — see .github/workflows/build.yaml.
+previous snapshot). Add --from-file PATH to build from a NOTAM list response saved by
+hand from a browser; nothing is then requested from CAAP, so new NOTAMs lack
+the detail-page fields (schedule, limits). CI runs this on a schedule — see .github/workflows/build.yaml.
 """
 import csv, html, io, json, os, re, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
@@ -249,9 +251,25 @@ def alt_display(rec):
 
 def main():
     print("fetching NOTAMs …", file=sys.stderr)
-    data = json.loads(curl(API, origin="https://learn.vatphil.com"))
+    src = None
+    if "--from-file" in sys.argv:
+        i = sys.argv.index("--from-file") + 1
+        if i >= len(sys.argv):
+            sys.exit("--from-file needs a path")
+        src = sys.argv[i]
+        if "--full" in sys.argv:
+            sys.exit("--full re-fetches from CAAP; it can't be used with --from-file")
+        if not os.path.isfile(src):
+            sys.exit("no such file: " + src)
+        with open(src, encoding="utf-8-sig") as f:
+            data = json.load(f)
+    else:
+        data = json.loads(curl(API, origin="https://learn.vatphil.com"))
     notams_raw = data.get("notams", [])
     print("  got", len(notams_raw), "of", data.get("pagination", {}).get("total"), file=sys.stderr)
+    total = data.get("pagination", {}).get("total")
+    if src and total and len(notams_raw) < total:
+        sys.exit("%s holds only %d of %d NOTAMs — nothing written" % (src, len(notams_raw), total))
     if not notams_raw:
         # never overwrite a good snapshot with an empty one (API hiccup / block)
         sys.exit("CAAP API returned no NOTAMs — keeping the existing %s" % os.path.relpath(OUT))
@@ -311,12 +329,14 @@ def main():
     # only hit CAAP for new ones. --full ignores the snapshot.
     prev = {} if "--full" in sys.argv else load_prev()
     todo = sum(1 for j in jobs if not _cached(prev.get(j[2])))
-    print("fetching %d new NOTAM modals (%d reused) …" % (todo, len(jobs) - todo), file=sys.stderr)
+    if not src:
+        print("fetching %d new NOTAM modals (%d reused) …" % (todo, len(jobs) - todo), file=sys.stderr)
     def enrich(job):
         rec, series, nid, body = job
         old = prev.get(nid)
         hit = _cached(old)
-        m = {k: old[k] for k in MODAL_KEYS if k in old} if hit else fetch_modal(series, nid)
+        m = ({k: old[k] for k in MODAL_KEYS if k in old} if hit
+             else {} if src else fetch_modal(series, nid))
         if m:
             rec["q"] = m.get("q")            # kept in the output so the next run can reuse it
         for k in ("low", "high", "sched", "ref", "fitem", "gitem"):
@@ -334,10 +354,11 @@ def main():
         alt = (m.get("alt") if hit else alt_display(rec)) or (parse_alt(body) or {}).get("txt")
         if alt:
             rec["alt"] = alt
-        return "reused" if hit else ("fetched" if m else "failed")
+        return "reused" if hit else ("fetched" if m else "skipped" if src else "failed")
     with ThreadPoolExecutor(max_workers=6) as ex:
         res = list(ex.map(enrich, jobs))
-    print("  %d fetched, %d reused, %d failed" % tuple(res.count(k) for k in ("fetched", "reused", "failed")),
+    print("  %d fetched, %d reused, %d failed, %d without details" %
+          tuple(res.count(k) for k in ("fetched", "reused", "failed", "skipped")),
           file=sys.stderr)
     # drop the transient item fields once alt/limits are computed
     for rec in notams:

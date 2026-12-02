@@ -1,6 +1,11 @@
 # Weather
 To be added
-
+## Surface Map
+![Surface Map](https://pubfiles.pagasa.dost.gov.ph/tamss/weather/surface_map.jpg)
+> Source: [PAGASA Aviation](https://www.pagasa.dost.gov.ph/)
+## Satellite Image
+![Satellite Image](https://src.meteopilipinas.gov.ph/repo/himawari/24hour/irsml/1irsml.gif)
+> Source: [PAGASA Aviation](https://www.pagasa.dost.gov.ph)
 ## PAGASA Multi-Level 30-HR Prognostic Charts
 
 ## 700hPa (~10,000 ft)
@@ -15,7 +20,7 @@ To be added
 ## 200hPa (~38,600 ft)
 ![200hPa Prog Chart](https://pubfiles.pagasa.dost.gov.ph/naia/PWGG20.gif)
 
-> Source: [PAGASA Aviation](https://www.pagasa.dost.gov.ph/aviation#terminal-aerodome-forecast)
+> Source: [PAGASA Aviation](https://www.pagasa.dost.gov.ph)
 > 
 ## Meteorological Aerodrome Report (METAR)
 
