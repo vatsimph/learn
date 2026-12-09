@@ -69,7 +69,7 @@ The airport reference point (ARP) is 173837N 1214359E, aerodrome elevation 75 FT
     <tr>
       <td style="text-align:center"><strong>RPUT_R_TWR</strong></td>
       <td style="text-align:center">Tuguegarao Radio</td>
-      <td style="text-align:center">122.850</td>
+      <td style="text-align:center">122.805</td>
       <td style="text-align:center">FSS, advisory within the AAZ</td>
     </tr>
   </tbody>
@@ -118,7 +118,7 @@ Tuguegarao operates VFR within the advisory zone, with a maximum of **two (2) ai
 
     With a single runway and no radar service, maintain a good lookout and self-announce on each leg of the circuit. Never enter or backtrack the runway until it is confirmed clear. Read back any hold short instruction with **"HOLDING SHORT"**.
 
-See the [Visual Flight Rules](vfr.md) page for the published traffic circuit.
+See the [Visual Flight Rules](vfr.md) page for the published VFR routes, reporting points and traffic circuit.
 
 ??? phraseology "Phraseology (advisory)"
 

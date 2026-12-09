@@ -251,6 +251,10 @@ APP will then issue your arrival clearance including the type of approach to exp
 
     If APP didn't give you any turns after you have passed the last waypoint on your routing, maintain your present heading.
 
+## VFR
+
+VFR arrival, departure and transit routes and the visual reporting points for Zamboanga are on the [Visual Flight Rules](vfr.md) page.
+
 *[ATZ]: Aerodrome Traffic Zone
 *[CTR]: Control Zone
 *[TMA]: Terminal Control Area
@@ -260,3 +264,4 @@ APP will then issue your arrival clearance including the type of approach to exp
 *[RNP]: Required Navigation Performance
 *[RPMZ_TWR]: Zamboanga Tower
 *[RPMZ_APP]: Zamboanga Approach
+*[VFR]: Visual Flight Rules

@@ -36,7 +36,7 @@ The airport caters passenger and cargo flights, as well as general and military 
     <tr>
       <td style="text-align:center"><strong>RPVK_APP</strong></td>
       <td style="text-align:center">Kalibo Approach</td>
-      <td style="text-align:center">122.400</td>
+      <td style="text-align:center">120.400</td>
       <td style="text-align:center">TMA 1500 ft - FL150</td>
     </tr>
   </tbody>

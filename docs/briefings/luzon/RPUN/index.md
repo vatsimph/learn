@@ -87,7 +87,7 @@ The airport caters to passenger and cargo flights, as well as general aviation.
 
     - **Naga ATZ** — circle 5 NM radius centered on the ARP, surface up to but excluding 2000 FT (Class B). Aerodrome control is provided by **Naga Tower (RPUN_TWR)**.
     - **Naga CTR** — circle 10 NM radius centered on the ARP, surface up to 1500 FT (Class D). Controlled by **Bicol Approach (RPLK_APP)**.
-    - **Bicol TMA** — 1500 FT to FL200 (Class D below FL130, Class A on ATS routes at FL130 and above). Controlled by **Bicol Approach (RPLK_APP)**.
+    - **Bicol TMA** — 1500 FT to FL200 (Class D below FL160, Class A on ATS routes at FL160 and above). Controlled by **Bicol Approach (RPLK_APP)**.
     - **Transition altitude:** 11,000 FT.
 
 ## Charts
@@ -245,6 +245,10 @@ APP will then issue your arrival clearance including the type of approach to exp
 
     If APP didn't give you any turns after you have passed the last waypoint on your routing, maintain your present heading.
 
+## VFR
+
+VFR arrival, departure and transit routes and the visual reporting points for Naga are on the [Visual Flight Rules](vfr.md) page.
+
 *[ATZ]: Aerodrome Traffic Zone
 *[CTR]: Control Zone
 *[TMA]: Terminal Control Area
@@ -252,3 +256,4 @@ APP will then issue your arrival clearance including the type of approach to exp
 *[STAR]: Standard Terminal Arrival Route
 *[RPUN_TWR]: Naga Tower
 *[RPLK_APP]: Bicol Approach
+*[VFR]: Visual Flight Rules

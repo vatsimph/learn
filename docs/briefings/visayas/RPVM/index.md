@@ -107,7 +107,7 @@ The airport caters passenger and cargo flights, as well as general and military 
     <tr>
       <td style="text-align:center"><strong>RPVM_DEL</strong></td>
       <td style="text-align:center">Clearance Delivery</td>
-      <td style="text-align:center">126.600</td>
+      <td style="text-align:center">125.100</td>
       <td style="text-align:center"></td>
     </tr>
     <tr>

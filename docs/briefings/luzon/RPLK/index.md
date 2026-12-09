@@ -88,7 +88,7 @@ The airport caters to passenger and cargo flights, as well as general aviation.
 
     - **Bicol ATZ** — circle 5 NM radius centered on the ARP, surface up to but excluding 2000 FT (Class B). Aerodrome control is provided by **Bicol Tower (RPLK_TWR)**.
     - **Bicol CTR** — circle 10 NM radius centered on the ARP, surface up to 1500 FT (Class D). Controlled by **Bicol Approach (RPLK_APP)**.
-    - **Legazpi TMA** — 1500 FT to FL200 (Class D below FL130, Class A on ATS routes at FL130 and above). Controlled by **Bicol Approach (RPLK_APP)**.
+    - **Legazpi TMA** — 1500 FT to FL200 (Class D below FL160, Class A on ATS routes at FL160 and above). Controlled by **Bicol Approach (RPLK_APP)**.
     - **Transition altitude:** 11,000 FT.
 
 ## Charts

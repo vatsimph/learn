@@ -414,6 +414,7 @@ Here you will find aerodrome briefings for the airports within the Philippines. 
     { icao: "RPMH", name: "Camiguin",             type: "Principal Class 2", lat:  9.2542, lon: 124.7092, region: "mindanao" },
     { icao: "RPMS", name: "Surigao",              type: "Principal Class 2", lat:  9.7578, lon: 125.4811, region: "mindanao" },
     { icao: "RPUX", name: "Plaridel",             type: "Community",         lat: 14.8908, lon: 120.8528, region: "luzon"    },
+    { icao: "RPUY", name: "Cauayan",              type: "Principal Class 1", lat: 16.9297, lon: 121.7533, region: "luzon"    },
   ];
 
   var SECTOR_INFO = {
@@ -909,6 +910,8 @@ Here you will find aerodrome briefings for the airports within the Philippines. 
     [RPUW →](https://learn.vatphil.com/briefings/luzon/RPUW/)
 
     [RPUX →](https://learn.vatphil.com/briefings/luzon/RPUX/)
+
+    [RPUY →](https://learn.vatphil.com/briefings/luzon/RPUY/)
 
 -   **Visayas**
 

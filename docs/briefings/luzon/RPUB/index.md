@@ -209,6 +209,45 @@ There is no radar approach service at Baguio. Establish contact with **Baguio To
 
 The chart shows the published VFR **arrival** (magenta) and **departure** (blue) routes and the visual reporting points around Baguio.
 
+## General Procedures for VFR Flights
+
+The following procedures apply to all VFR flights entering, leaving, operating within or transiting the vicinity of the Baguio ATZ.
+
+1. Departing VFR flights shall contact **Baguio Tower (123.5 MHZ)** for start-up, taxi and take-off clearance, and maintain a listening watch until instructed to leave the frequency or switch to **UNICOM (121.9 MHZ)**.
+2. Arriving VFR flights shall contact Baguio Tower approaching **15 NM** inbound, and must establish two-way radio contact by **5 NM**.
+3. All ATC instructions and traffic information shall be acknowledged and complied with.
+4. Obtain the latest altimeter setting (QNH) from Baguio Tower.
+5. Any deviation from the procedures is subject to ATC approval.
+
+## VFR Departures
+
+=== "RWY 09"
+
+    **Northwest Bound:** After airborne, make a straight-out departure, then turn left towards MINES VIEW CONDO. Fly northwestward to BENGUET HIGH, continue towards SLU-SABLAN and proceed to destination or as instructed by ATC.
+
+    **South Bound:** After airborne, make a straight-out departure, then turn right towards West of ITOGON RESORTS. Continue towards West of AMPUCAO DAM and proceed to destination or as instructed by ATC.
+
+=== "RWY 27"
+
+    **Northwest Bound:** After airborne, make a straight-out departure, then turn right towards BENGUET HIGH. Continue towards SLU-SABLAN and proceed to destination or as instructed by ATC.
+
+    **South Bound:** After airborne, make a downwind departure and request clearance to cross midfield or abeam threshold RWY 27 towards West of ITOGON RESORTS. Continue towards West of AMPUCAO DAM and proceed to destination or as instructed by ATC.
+
+## VFR Arrivals
+
+=== "RWY 09"
+
+    **From the Northwest:** Report approaching EPIC MALL. Fly southeastward to GOLDEN HILLS, keeping to the west side of the Bauang-Baguio Road. Continue towards COCA-COLA. Request clearance to join base RWY 09 or proceed as instructed by ATC.
+
+    **From the South:** Report approaching SAN ROQUE DAM. Continue towards DALUPIRIP via East of AMPUCAO DAM, keeping to the west side of the Agno River. Abeam DALUPIRIP, turn left towards East of ITOGON RESORTS. Request clearance to cross midfield or abeam threshold RWY 27 to join downwind RWY 09 or proceed as instructed by ATC.
+
+=== "RWY 27"
+
+    **From the Northwest:** Report approaching EPIC MALL. Fly southeastward to GOLDEN HILLS, keeping to the west side of the Bauang-Baguio Road. Continue towards COCA-COLA. Request clearance to join downwind RWY 27 or proceed as instructed by ATC.
+
+    **From the South:** Report approaching SAN ROQUE DAM. Continue towards DALUPIRIP via East of AMPUCAO DAM, keeping to the west side of the Agno River. Fly northwestward to East of ITOGON RESORTS. Request clearance to join final RWY 27, or to cross midfield to join downwind RWY 27, or proceed as instructed by ATC.
+
+
 ## Traffic Circuit
 
 !!! warning "High-altitude aerodrome and terrain"
@@ -232,8 +271,62 @@ The chart shows the published VFR **arrival** (magenta) and **departure** (blue)
     - **Arriving aircraft** shall enter the traffic circuit on the **downwind leg at an angle of 45 degrees**.
     - **Departing aircraft** shall follow the traffic circuit and **leave the circuit at an angle of 45 degrees**.
 
+## Helicopter Operations
+
+The helicopter landing/take-off area is at the western end of the runway, **500 FT from threshold RWY 09**. VFR helicopters follow the published helicopter traffic circuit at **5000 FT** (other altitudes subject to ATC approval).
+
+- Except when cleared by Baguio Tower, VFR helicopters shall not take off, land or enter the ATZ when the ceiling is below **1000 FT AGL** or ground visibility is below **1.5 NM**.
+- Helicopters departing within 10 NM of Baguio shall contact Baguio Tower on 123.5 MHZ.
+- Report to Baguio Tower when clear of final RWY 09/27 after crossing.
+- Helicopters in the helicopter circuit do **not** have priority over fixed-wing traffic in the landing sequence.
+
+=== "RWY 09"
+
+    **Departure — North Bound:** After airborne, start a left turn after threshold RWY 27, then join the helicopter traffic circuit.
+
+    **Departure — South Bound:** After airborne, start a right turn after threshold RWY 27. A straight-out departure may be permitted with clearance from Baguio Tower.
+
+    **Arrival:** Report 5 NM to the airport. Request to join the helicopter traffic circuit at 5000 FT, then descend on base leg to final. A straight-in approach from the south via Kennon Road may be permitted with clearance.
+
+=== "RWY 27"
+
+    **Departure — North Bound:** After airborne, start a right turn, then proceed to destination.
+
+    **Departure — South Bound:** After airborne, start a left turn to Kennon Road, then proceed to destination.
+
+    **Arrival:** Report 5 NM to the airport. Request to join the helicopter traffic circuit at 5000 FT, then descend on base leg to final. A straight-in approach from the east may be permitted with clearance.
+
+## Visual Landmarks and Reporting Points
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align:center">Reporting Point</th>
+      <th style="text-align:center">Coordinates</th>
+      <th style="text-align:center">Distance from ARP (NM)</th>
+      <th style="text-align:center">Relative Position</th>
+      <th style="text-align:center">Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td style="text-align:center"><strong>AMPUCAO DAM</strong></td><td style="text-align:center">161408N 1204041E</td><td style="text-align:center">9.0</td><td style="text-align:center">SE</td><td style="text-align:center">Ampucao Dam</td></tr>
+    <tr><td style="text-align:center"><strong>BENGUET HIGH</strong></td><td style="text-align:center">162718N 1203422E</td><td style="text-align:center">5.5</td><td style="text-align:center">NW</td><td style="text-align:center">Benguet High School Oval Field</td></tr>
+    <tr><td style="text-align:center"><strong>COCA-COLA</strong></td><td style="text-align:center">162547N 1203253E</td><td style="text-align:center">5.2</td><td style="text-align:center">NW</td><td style="text-align:center">Coca-Cola Distribution Center</td></tr>
+    <tr><td style="text-align:center"><strong>DALUPIRIP</strong></td><td style="text-align:center">161933N 1204326E</td><td style="text-align:center">6.7</td><td style="text-align:center">SE</td><td style="text-align:center">Barangay Dalupirip</td></tr>
+    <tr><td style="text-align:center"><strong>EPIC MALL</strong></td><td style="text-align:center">163151N 1202320E</td><td style="text-align:center">16.2</td><td style="text-align:center">NW</td><td style="text-align:center">Epic Mall, Naguilian</td></tr>
+    <tr><td style="text-align:center"><strong>GOLDEN HILLS</strong></td><td style="text-align:center">162651N 1203052E</td><td style="text-align:center">7.4</td><td style="text-align:center">NW</td><td style="text-align:center">Baguio Golden Hills</td></tr>
+    <tr><td style="text-align:center"><strong>ITOGON RESORTS</strong></td><td style="text-align:center">162129N 1204031E</td><td style="text-align:center">3.4</td><td style="text-align:center">SE</td><td style="text-align:center">Itogon Mountain View Resorts</td></tr>
+    <tr><td style="text-align:center"><strong>MINES VIEW CONDO</strong></td><td style="text-align:center">162511N 1203731E</td><td style="text-align:center">2.7</td><td style="text-align:center">N</td><td style="text-align:center">Mines View Condominium</td></tr>
+    <tr><td style="text-align:center"><strong>SAN ROQUE DAM</strong></td><td style="text-align:center">160858N 1204051E</td><td style="text-align:center">13.9</td><td style="text-align:center">SE</td><td style="text-align:center">San Roque Dam</td></tr>
+    <tr><td style="text-align:center"><strong>SLU-SABLAN</strong></td><td style="text-align:center">162905N 1203046E</td><td style="text-align:center">9.0</td><td style="text-align:center">NW</td><td style="text-align:center">SLU Centennial Village, Sablan</td></tr>
+  </tbody>
+</table>
+
 *[ATZ]: Aerodrome Traffic Zone
 *[AGL]: Above Ground Level
 *[SID]: Standard Instrument Departure
 *[CTR]: Control Zone
 *[RPUB_TWR]: Baguio Tower
+*[VFR]: Visual Flight Rules
+*[ARP]: Aerodrome Reference Point
+*[UNICOM]: Universal Communications

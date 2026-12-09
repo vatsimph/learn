@@ -113,7 +113,9 @@
 | --- | --- | --- |
 | **RPUX_TWR** | Plaridel Tower | 122.400 MHz |
 
-## RPUY - Cauyan Airport
+## RPUY - Cauayan Airport
 | Callsign | Position | Frequency |
 | --- | --- | --- |
-| **RPUY_R_TWR** | Cauyan Radio | 122.700 MHz |
+| **RPUY_TWR** | Cauayan Tower | 122.700 MHz |
+| **RPUY_R_TWR** | Cauayan Radio | 122.700 MHz |
+| **RPUY_APP** | Cauayan Approach | 125.225 MHz |

@@ -126,6 +126,45 @@ Siargao Tower provides aerodrome control only, and the aerodrome operates VFR. O
 
 The chart shows the published VFR **arrival** (magenta) and **departure** (blue) routes and the visual reporting points around Siargao.
 
+## General Procedures for VFR Flights
+
+The following procedures apply to all VFR flights entering, leaving or operating within the Siargao ATZ.
+
+1. Departing VFR flights shall maintain a listening watch on **Butuan Approach (121.3 MHZ)**. Report to Siargao Tower when switching to Butuan Approach.
+2. Arriving VFR flights shall remain in contact with **Butuan Approach (121.3 MHZ)** until instructed to switch to **Siargao Tower (127.1 MHZ)**.
+3. Advisories and traffic information shall be acknowledged.
+4. Any deviation from the procedures shall be advised without delay to the appropriate ATS unit.
+5. Helicopters are treated as fixed-wing aircraft and follow the same VFR arrival and departure procedures.
+
+## VFR Departures
+
+=== "RWY 01"
+
+    **Northwest Bound:** Turn left towards DEL CARMEN, then LOONAN BAY. Continue climbing towards the South of HALIAN ISLAND and proceed to destination. Report approaching LOONAN BAY and abeam HALIAN ISLAND, and report switching to Butuan Approach.
+
+    **South Bound:** Turn left for a left downwind departure. Report to Siargao Tower when proceeding towards MIDDLE BUCAS GRANDE. Report 5 miles out and switching to Butuan Approach.
+
+=== "RWY 19"
+
+    **Northwest Bound:** Turn right towards LOONAN BAY. Continue climbing towards the South of HALIAN ISLAND. Report approaching LOONAN BAY and abeam HALIAN ISLAND, and report switching to Butuan Approach.
+
+    **South Bound:** Fly runway heading towards MIDDLE BUCAS GRANDE. Report 5 miles out and switching to Butuan Approach.
+
+## VFR Arrivals
+
+=== "RWY 01"
+
+    **From the Northwest:** Report North of HALIAN ISLAND. Fly towards BABAN LAGOON. Request to join left downwind RWY 01 or proceed as instructed by Siargao Tower.
+
+    **From the South:** Report approaching KANLANUK BAY, follow the shoreline and report approaching BUCAS POINT. Report approaching PAMAY BAY and request to join left base RWY 01 or proceed as instructed by Siargao Tower.
+
+=== "RWY 19"
+
+    **From the Northwest:** Report North of HALIAN ISLAND. Fly towards BABAN LAGOON. Request to join right base RWY 19 or proceed as instructed by Siargao Tower.
+
+    **From the South:** Report approaching KANLANUK BAY, follow the shoreline and report approaching BUCAS POINT. Report approaching PAMAY BAY and request to join right downwind RWY 19 or proceed as instructed by Siargao Tower.
+
+
 ## Traffic Circuit
 
 === "RWY 01"
@@ -145,9 +184,34 @@ The chart shows the published VFR **arrival** (magenta) and **departure** (blue)
     - **Arriving aircraft** shall enter the traffic circuit on the **downwind leg at an angle of 45 degrees**.
     - **Departing aircraft** shall follow the traffic circuit and **leave the circuit at an angle of 45 degrees**.
 
+## Visual Landmarks and Reporting Points
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align:center">Reporting Point</th>
+      <th style="text-align:center">Coordinates</th>
+      <th style="text-align:center">Distance from ARP (NM)</th>
+      <th style="text-align:center">Relative Position</th>
+      <th style="text-align:center">Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td style="text-align:center"><strong>BABAN LAGOON</strong></td><td style="text-align:center">095357N 1255742E</td><td style="text-align:center">4.0</td><td style="text-align:center">NW</td><td style="text-align:center">Lagoon northwest of the airport</td></tr>
+    <tr><td style="text-align:center"><strong>BUCAS POINT</strong></td><td style="text-align:center">094535N 1255502E</td><td style="text-align:center">8.3</td><td style="text-align:center">SW</td><td style="text-align:center">Northwestern tip of Bucas Grande Island</td></tr>
+    <tr><td style="text-align:center"><strong>DEL CARMEN</strong></td><td style="text-align:center">095209N 1255812E</td><td style="text-align:center">2.75</td><td style="text-align:center">WNW</td><td style="text-align:center">Municipality west of the airport</td></tr>
+    <tr><td style="text-align:center"><strong>HALIAN ISLAND</strong></td><td style="text-align:center">095531N 1254835E</td><td style="text-align:center">12.8</td><td style="text-align:center">WNW</td><td style="text-align:center">Island between Siargao and Dinagat Islands</td></tr>
+    <tr><td style="text-align:center"><strong>KANLANUK BAY</strong></td><td style="text-align:center">093958N 1255442E</td><td style="text-align:center">13.0</td><td style="text-align:center">SW</td><td style="text-align:center">Largest bay on the west of Bucas Grande Island</td></tr>
+    <tr><td style="text-align:center"><strong>LOONAN BAY</strong></td><td style="text-align:center">095249N 1255502E</td><td style="text-align:center">6.0</td><td style="text-align:center">W</td><td style="text-align:center">Bay on the eastern part of Siargao Island, east of Poneas Islet</td></tr>
+    <tr><td style="text-align:center"><strong>MIDDLE BUCAS GRANDE</strong></td><td style="text-align:center">094242N 1255950E</td><td style="text-align:center">9.0</td><td style="text-align:center">S</td><td style="text-align:center">Middle of the three islands known as Bucas Grande</td></tr>
+    <tr><td style="text-align:center"><strong>PAMAY BAY</strong></td><td style="text-align:center">094840N 1255826E</td><td style="text-align:center">3.8</td><td style="text-align:center">SW</td><td style="text-align:center">Small bay southwest of the airport, west of Bitoon and south of Del Carmen</td></tr>
+  </tbody>
+</table>
+
 *[ATZ]: Aerodrome Traffic Zone
 *[CTR]: Control Zone
 *[VFR]: Visual Flight Rules
 *[PCN]: Pavement Classification Number
 *[RPME_APP]: Butuan Approach
 *[RPNS_TWR]: Siargao Tower
+*[ARP]: Aerodrome Reference Point

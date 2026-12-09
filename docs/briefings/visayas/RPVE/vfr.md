@@ -2,7 +2,7 @@
 
 1. All VFR aircraft must be able to tune to frequencies in the VATSIM network, including, but not limited to:
     1. 118.600 MHz (RPVE_TWR)
-    2. 122.400 Mhz (RPVK_APP)
+    2. 120.400 MHz (RPVK_APP)
     3. 121.500 MHz (Emergency Frequency)
 
 2. All arriving VFR flights shall establish contact and remain on listening watch with RPVE_TWR upon entering the Caticlan CTR, or establish two-way radio contact 10 NM to the airport
