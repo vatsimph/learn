@@ -1,7 +1,315 @@
 {
-"_about": "Airspace Explorer zones. CTR = polygon from 2609.ese; ATZ/AAZ = 5 NM circles. Coords from 2609.sct [AIRPORT]; freq from VoiceChannels.txt. Covers every staffable VATPHIL airport.",
-"generated": "2026-10-06T16:21:09Z",
+"_about": "Airspace Explorer zones. CTR = polygon from 2612.ese; ATZ/AAZ = 5 NM circles. Coords from 2612.sct [AIRPORT]; freq from VoiceChannels.txt. Covers every staffable VATPHIL airport.",
+"airac": "2612",
+"generated": "2026-12-10T00:23:49Z",
 "zones": [
+{
+"icao": "RPLB",
+"name": "Subic",
+"type": "CTR",
+"typeName": "Control Zone",
+"geom": "polygon",
+"coords": [
+[
+14.78429,
+120.39635
+],
+[
+14.7698,
+120.39703
+],
+[
+14.75531,
+120.39638
+],
+[
+14.74093,
+120.39443
+],
+[
+14.72676,
+120.3912
+],
+[
+14.71293,
+120.3867
+],
+[
+14.69952,
+120.38097
+],
+[
+14.68665,
+120.37406
+],
+[
+14.67441,
+120.36601
+],
+[
+14.66289,
+120.3569
+],
+[
+14.65219,
+120.34678
+],
+[
+14.64238,
+120.33574
+],
+[
+14.63354,
+120.32385
+],
+[
+14.62573,
+120.31122
+],
+[
+14.61902,
+120.29793
+],
+[
+14.61345,
+120.28409
+],
+[
+14.60907,
+120.2698
+],
+[
+14.60591,
+120.25517
+],
+[
+14.604,
+120.24031
+],
+[
+14.60334,
+120.22533
+],
+[
+14.60395,
+120.21036
+],
+[
+14.60582,
+120.1955
+],
+[
+14.60894,
+120.18085
+],
+[
+14.61327,
+120.16655
+],
+[
+14.6188,
+120.15269
+],
+[
+14.62547,
+120.13938
+],
+[
+14.63324,
+120.12672
+],
+[
+14.64205,
+120.11481
+],
+[
+14.65183,
+120.10374
+],
+[
+14.6625,
+120.09358
+],
+[
+14.67399,
+120.08443
+],
+[
+14.68621,
+120.07635
+],
+[
+14.69906,
+120.0694
+],
+[
+14.71245,
+120.06362
+],
+[
+14.72627,
+120.05908
+],
+[
+14.74042,
+120.0558
+],
+[
+14.7548,
+120.05381
+],
+[
+14.76929,
+120.05312
+],
+[
+14.78378,
+120.05374
+],
+[
+14.79817,
+120.05566
+],
+[
+14.81234,
+120.05888
+],
+[
+14.82618,
+120.06336
+],
+[
+14.8396,
+120.06907
+],
+[
+14.85248,
+120.07597
+],
+[
+14.86473,
+120.08401
+],
+[
+14.87625,
+120.09312
+],
+[
+14.88697,
+120.10323
+],
+[
+14.89679,
+120.11428
+],
+[
+14.90564,
+120.12617
+],
+[
+14.91346,
+120.13881
+],
+[
+14.92018,
+120.15211
+],
+[
+14.92576,
+120.16597
+],
+[
+14.93014,
+120.18028
+],
+[
+14.93331,
+120.19493
+],
+[
+14.93522,
+120.20981
+],
+[
+14.93588,
+120.22481
+],
+[
+14.93527,
+120.23981
+],
+[
+14.9334,
+120.25469
+],
+[
+14.93028,
+120.26936
+],
+[
+14.92593,
+120.28368
+],
+[
+14.9204,
+120.29755
+],
+[
+14.91372,
+120.31087
+],
+[
+14.90594,
+120.32355
+],
+[
+14.89712,
+120.33546
+],
+[
+14.88733,
+120.34654
+],
+[
+14.87664,
+120.35669
+],
+[
+14.86514,
+120.36584
+],
+[
+14.85292,
+120.37391
+],
+[
+14.84006,
+120.38085
+],
+[
+14.82666,
+120.3866
+],
+[
+14.81283,
+120.39113
+],
+[
+14.79867,
+120.39439
+],
+[
+14.78429,
+120.39635
+]
+],
+"class": "D",
+"lower": "SFC",
+"upper": "1500 FT",
+"unit": "Subic Approach",
+"freq": "119.100",
+"brief": "../luzon/RPLB/"
+},
 {
 "icao": "RPLB",
 "name": "Subic",
@@ -17,7 +325,8 @@
 "lower": "SFC",
 "upper": "2000 FT",
 "unit": "Subic Tower",
-"freq": "118.200"
+"freq": "118.200",
+"brief": "../luzon/RPLB/"
 },
 {
 "icao": "RPLC",
@@ -323,7 +632,8 @@
 "lower": "SFC",
 "upper": "1500 FT",
 "unit": "Clark Approach",
-"freq": "119.200"
+"freq": "119.200",
+"brief": "../luzon/RPLC/"
 },
 {
 "icao": "RPLC",
@@ -340,7 +650,8 @@
 "lower": "SFC",
 "upper": "2000 FT",
 "unit": "Clark Tower",
-"freq": "118.700"
+"freq": "118.700",
+"brief": "../luzon/RPLC/"
 },
 {
 "icao": "RPLI",
@@ -646,7 +957,8 @@
 "lower": "SFC",
 "upper": "1500 FT",
 "unit": "Laoag Approach",
-"freq": "122.300"
+"freq": "122.300",
+"brief": "../luzon/RPLI/"
 },
 {
 "icao": "RPLI",
@@ -663,7 +975,8 @@
 "lower": "SFC",
 "upper": "2000 FT",
 "unit": "Laoag Tower",
-"freq": "118.100"
+"freq": "118.100",
+"brief": "../luzon/RPLI/"
 },
 {
 "icao": "RPLK",
@@ -680,7 +993,8 @@
 "lower": "SFC",
 "upper": "2000 FT",
 "unit": "Bicol Tower",
-"freq": "118.700"
+"freq": "118.700",
+"brief": "../luzon/RPLK/"
 },
 {
 "icao": "RPLL",
@@ -1018,7 +1332,8 @@
 "lower": "SFC",
 "upper": "2500 FT",
 "unit": "Manila Approach",
-"freq": "124.800"
+"freq": "124.800",
+"brief": "../luzon/RPLL/"
 },
 {
 "icao": "RPLL",
@@ -1035,7 +1350,8 @@
 "lower": "SFC",
 "upper": "2000 FT",
 "unit": "Manila Tower",
-"freq": "118.100"
+"freq": "118.100",
+"brief": "../luzon/RPLL/"
 },
 {
 "icao": "RPLS",
@@ -1184,8 +1500,8 @@
 "typeName": "Aerodrome Traffic Zone",
 "geom": "circle",
 "center": [
-7.16479,
-124.21016
+7.16472,
+124.21028
 ],
 "radiusNm": 5.0,
 "class": "B",
@@ -1498,7 +1814,8 @@
 "lower": "SFC",
 "upper": "1500 FT",
 "unit": "Davao Approach",
-"freq": "122.400"
+"freq": "122.400",
+"brief": "../mindanao/RPMD/"
 },
 {
 "icao": "RPMD",
@@ -1515,7 +1832,8 @@
 "lower": "SFC",
 "upper": "2000 FT",
 "unit": "Davao Tower",
-"freq": "118.100"
+"freq": "118.100",
+"brief": "../mindanao/RPMD/"
 },
 {
 "icao": "RPME",
@@ -1821,7 +2139,8 @@
 "lower": "SFC",
 "upper": "1500 FT",
 "unit": "Butuan Approach",
-"freq": "121.300"
+"freq": "121.300",
+"brief": "../mindanao/RPME/"
 },
 {
 "icao": "RPME",
@@ -1838,7 +2157,26 @@
 "lower": "SFC",
 "upper": "2000 FT",
 "unit": "Butuan Tower",
-"freq": "123.200"
+"freq": "123.200",
+"brief": "../mindanao/RPME/"
+},
+{
+"icao": "RPMG",
+"name": "Dipolog",
+"type": "ATZ",
+"typeName": "Aerodrome Traffic Zone",
+"geom": "circle",
+"center": [
+8.60194,
+123.34194
+],
+"radiusNm": 5.0,
+"class": "B",
+"lower": "SFC",
+"upper": "2000 FT",
+"unit": "Dipolog Tower",
+"freq": "123.800",
+"brief": "../mindanao/RPMG/"
 },
 {
 "icao": "RPMJ",
@@ -1870,7 +2208,7 @@
 "radiusNm": 5.0,
 "class": "G",
 "lower": "SFC",
-"upper": "FL130",
+"upper": "2000 FT",
 "unit": "Ozamis Radio",
 "freq": "124.100"
 },
@@ -1878,7 +2216,7 @@
 "icao": "RPMP",
 "name": "Pagadian",
 "type": "ATZ",
-"typeName": "Aerodrome Advisory Zone",
+"typeName": "Aerodrome Traffic Zone",
 "geom": "circle",
 "center": [
 7.82671,
@@ -2195,7 +2533,8 @@
 "lower": "SFC",
 "upper": "1500 FT",
 "unit": "Tambler Approach",
-"freq": "119.100"
+"freq": "119.100",
+"brief": "../mindanao/RPMR/"
 },
 {
 "icao": "RPMR",
@@ -2212,7 +2551,8 @@
 "lower": "SFC",
 "upper": "2000 FT",
 "unit": "Tambler Tower",
-"freq": "118.400"
+"freq": "118.400",
+"brief": "../mindanao/RPMR/"
 },
 {
 "icao": "RPMS",
@@ -2229,7 +2569,8 @@
 "lower": "SFC",
 "upper": "2000 FT",
 "unit": "Surigao Radio",
-"freq": "122.000"
+"freq": "122.000",
+"brief": "../mindanao/RPMS/"
 },
 {
 "icao": "RPMY",
@@ -2534,8 +2875,9 @@
 "class": "D",
 "lower": "SFC",
 "upper": "1500 FT",
-"unit": "Cagayan Approach",
-"freq": "125.500"
+"unit": "Laguindingan Approach",
+"freq": "125.500",
+"brief": "../mindanao/RPMY/"
 },
 {
 "icao": "RPMY",
@@ -2552,7 +2894,8 @@
 "lower": "SFC",
 "upper": "2000 FT",
 "unit": "Laguindingan Tower",
-"freq": "122.600"
+"freq": "122.600",
+"brief": "../mindanao/RPMY/"
 },
 {
 "icao": "RPMZ",
@@ -2858,7 +3201,8 @@
 "lower": "SFC",
 "upper": "1500 FT",
 "unit": "Zamboanga Approach",
-"freq": "122.700"
+"freq": "122.700",
+"brief": "../mindanao/RPMZ/"
 },
 {
 "icao": "RPMZ",
@@ -2875,7 +3219,8 @@
 "lower": "SFC",
 "upper": "2000 FT",
 "unit": "Zamboanga Tower",
-"freq": "123.500"
+"freq": "123.500",
+"brief": "../mindanao/RPMZ/"
 },
 {
 "icao": "RPNS",
@@ -2892,7 +3237,8 @@
 "lower": "SFC",
 "upper": "2000 FT",
 "unit": "Siargao Tower",
-"freq": "127.100"
+"freq": "127.100",
+"brief": "../mindanao/RPNS/"
 },
 {
 "icao": "RPSP",
@@ -3198,7 +3544,8 @@
 "lower": "SFC",
 "upper": "1500 FT",
 "unit": "Panglao Tower",
-"freq": "124.500"
+"freq": "124.500",
+"brief": "../visayas/RPSP/"
 },
 {
 "icao": "RPSP",
@@ -3215,7 +3562,8 @@
 "lower": "SFC",
 "upper": "2000 FT",
 "unit": "Panglao Tower",
-"freq": "124.500"
+"freq": "124.500",
+"brief": "../visayas/RPSP/"
 },
 {
 "icao": "RPSV",
@@ -3232,7 +3580,8 @@
 "lower": "SFC",
 "upper": "2000 FT",
 "unit": "San Vicente Radio",
-"freq": "123.300"
+"freq": "123.300",
+"brief": "../visayas/RPSV/"
 },
 {
 "icao": "RPUB",
@@ -3249,24 +3598,8 @@
 "lower": "SFC",
 "upper": "2000 FT",
 "unit": "Baguio Tower",
-"freq": "123.500"
-},
-{
-"icao": "RPUF",
-"name": "Basa",
-"type": "ATZ",
-"typeName": "Aerodrome Traffic Zone",
-"geom": "circle",
-"center": [
-14.98667,
-120.49333
-],
-"radiusNm": 5.0,
-"class": "B",
-"lower": "SFC",
-"upper": "2000 FT",
-"unit": "Basa Tower",
-"freq": "128.200"
+"freq": "123.500",
+"brief": "../luzon/RPUB/"
 },
 {
 "icao": "RPUH",
@@ -3589,7 +3922,8 @@
 "lower": "SFC",
 "upper": "1500 FT",
 "unit": "Naga Tower",
-"freq": "122.100"
+"freq": "122.100",
+"brief": "../luzon/RPUN/"
 },
 {
 "icao": "RPUN",
@@ -3606,7 +3940,8 @@
 "lower": "SFC",
 "upper": "2000 FT",
 "unit": "Naga Tower",
-"freq": "122.100"
+"freq": "122.100",
+"brief": "../luzon/RPUN/"
 },
 {
 "icao": "RPUO",
@@ -3623,7 +3958,8 @@
 "lower": "SFC",
 "upper": "2000 FT",
 "unit": "Basco Radio",
-"freq": "122.000"
+"freq": "122.000",
+"brief": "../luzon/RPUO/"
 },
 {
 "icao": "RPUQ",
@@ -3649,15 +3985,16 @@
 "typeName": "Aerodrome Traffic Zone",
 "geom": "circle",
 "center": [
-16.59451,
-120.30312
+16.59556,
+120.30333
 ],
 "radiusNm": 5.0,
 "class": "B",
 "lower": "SFC",
 "upper": "2000 FT",
 "unit": "San Fernando Tower",
-"freq": "122.100"
+"freq": "122.100",
+"brief": "../luzon/RPUS/"
 },
 {
 "icao": "RPUT",
@@ -3674,7 +4011,8 @@
 "lower": "SFC",
 "upper": "2000 FT",
 "unit": "Tuguegarao Radio",
-"freq": "119.800"
+"freq": "122.800",
+"brief": "../luzon/RPUT/"
 },
 {
 "icao": "RPUV",
@@ -3691,7 +4029,8 @@
 "lower": "SFC",
 "upper": "2000 FT",
 "unit": "Virac Radio",
-"freq": "128.500"
+"freq": "128.500",
+"brief": "../luzon/RPUV/"
 },
 {
 "icao": "RPUW",
@@ -3708,7 +4047,8 @@
 "lower": "SFC",
 "upper": "2000 FT",
 "unit": "Marinduque Radio",
-"freq": "122.000"
+"freq": "122.000",
+"brief": "../luzon/RPUW/"
 },
 {
 "icao": "RPUX",
@@ -3717,32 +4057,77 @@
 "typeName": "Aerodrome Traffic Zone",
 "geom": "circle",
 "center": [
-14.89083,
-120.85278
+14.8908,
+120.8528
 ],
 "radiusNm": 5.0,
 "class": "B",
 "lower": "SFC",
 "upper": "2000 FT",
 "unit": "Plaridel Control Tower",
-"freq": "122.400"
+"freq": "122.400",
+"brief": "../luzon/RPUX/"
 },
 {
 "icao": "RPUY",
 "name": "Cauayan",
-"type": "AAZ",
-"typeName": "Aerodrome Advisory Zone",
+"type": "CTR",
+"typeName": "Control Zone",
+"geom": "polygon",
+"coords": [
+[
+17.29861,
+121.39194
+],
+[
+17.36972,
+121.93889
+],
+[
+16.91472,
+122.04639
+],
+[
+16.62722,
+121.85083
+],
+[
+16.40444,
+121.48333
+],
+[
+16.69583,
+121.26917
+],
+[
+17.29861,
+121.39194
+]
+],
+"class": "D",
+"lower": "SFC",
+"upper": "9000 FT",
+"unit": "Cauayan Approach",
+"freq": "125.225",
+"brief": "../luzon/RPUY/"
+},
+{
+"icao": "RPUY",
+"name": "Cauayan",
+"type": "ATZ",
+"typeName": "Aerodrome Traffic Zone",
 "geom": "circle",
 "center": [
 16.92972,
 121.75333
 ],
 "radiusNm": 5.0,
-"class": "G",
+"class": "B",
 "lower": "SFC",
 "upper": "2000 FT",
-"unit": "Cauayan Radio",
-"freq": "122.700"
+"unit": "Cauayan Tower",
+"freq": "122.700",
+"brief": "../luzon/RPUY/"
 },
 {
 "icao": "RPVA",
@@ -4048,7 +4433,8 @@
 "lower": "SFC",
 "upper": "1500 FT",
 "unit": "Tacloban Approach",
-"freq": "120.800"
+"freq": "120.800",
+"brief": "../visayas/RPVA/"
 },
 {
 "icao": "RPVA",
@@ -4065,7 +4451,8 @@
 "lower": "SFC",
 "upper": "2000 FT",
 "unit": "Tacloban Tower",
-"freq": "124.300"
+"freq": "124.300",
+"brief": "../visayas/RPVA/"
 },
 {
 "icao": "RPVB",
@@ -4371,7 +4758,8 @@
 "lower": "SFC",
 "upper": "1500 FT",
 "unit": "Bacolod Approach",
-"freq": "121.000"
+"freq": "121.000",
+"brief": "../visayas/RPVB/"
 },
 {
 "icao": "RPVB",
@@ -4388,7 +4776,8 @@
 "lower": "SFC",
 "upper": "2000 FT",
 "unit": "Bacolod Tower",
-"freq": "118.800"
+"freq": "118.800",
+"brief": "../visayas/RPVB/"
 },
 {
 "icao": "RPVC",
@@ -4397,8 +4786,8 @@
 "typeName": "Aerodrome Advisory Zone",
 "geom": "circle",
 "center": [
-12.07698,
-124.5478
+12.07278,
+124.545
 ],
 "radiusNm": 5.0,
 "class": "G",
@@ -4711,7 +5100,8 @@
 "lower": "SFC",
 "upper": "1500 FT",
 "unit": "Dumaguete Tower",
-"freq": "129.700"
+"freq": "129.700",
+"brief": "../visayas/RPVD/"
 },
 {
 "icao": "RPVD",
@@ -4728,7 +5118,8 @@
 "lower": "SFC",
 "upper": "2000 FT",
 "unit": "Dumaguete Tower",
-"freq": "129.700"
+"freq": "129.700",
+"brief": "../visayas/RPVD/"
 },
 {
 "icao": "RPVE",
@@ -5034,7 +5425,8 @@
 "lower": "SFC",
 "upper": "1500 FT",
 "unit": "Caticlan Tower",
-"freq": "118.600"
+"freq": "118.600",
+"brief": "../visayas/RPVE/"
 },
 {
 "icao": "RPVE",
@@ -5051,7 +5443,8 @@
 "lower": "SFC",
 "upper": "2000 FT",
 "unit": "Caticlan Tower",
-"freq": "118.600"
+"freq": "118.600",
+"brief": "../visayas/RPVE/"
 },
 {
 "icao": "RPVF",
@@ -5060,15 +5453,16 @@
 "typeName": "Aerodrome Advisory Zone",
 "geom": "circle",
 "center": [
-12.50223,
-124.63585
+12.50222,
+124.63583
 ],
 "radiusNm": 5.0,
 "class": "G",
 "lower": "SFC",
 "upper": "2000 FT",
 "unit": "Catarman Radio",
-"freq": "122.700"
+"freq": "122.700",
+"brief": "../visayas/RPVF/"
 },
 {
 "icao": "RPVI",
@@ -5374,7 +5768,8 @@
 "lower": "SFC",
 "upper": "1500 FT",
 "unit": "Iloilo Tower",
-"freq": "123.400"
+"freq": "123.400",
+"brief": "../visayas/RPVI/"
 },
 {
 "icao": "RPVI",
@@ -5391,24 +5786,8 @@
 "lower": "SFC",
 "upper": "2000 FT",
 "unit": "Iloilo Tower",
-"freq": "123.400"
-},
-{
-"icao": "RPVJ",
-"name": "Masbate",
-"type": "AAZ",
-"typeName": "Aerodrome Advisory Zone",
-"geom": "circle",
-"center": [
-12.3694,
-123.62981
-],
-"radiusNm": 5.0,
-"class": "G",
-"lower": "SFC",
-"upper": "2000 FT",
-"unit": "Masbate Radio",
-"freq": "122.000"
+"freq": "123.400",
+"brief": "../visayas/RPVI/"
 },
 {
 "icao": "RPVK",
@@ -5714,7 +6093,8 @@
 "lower": "SFC",
 "upper": "1500 FT",
 "unit": "Kalibo Approach",
-"freq": "120.400"
+"freq": "120.400",
+"brief": "../visayas/RPVK/"
 },
 {
 "icao": "RPVK",
@@ -5731,7 +6111,8 @@
 "lower": "SFC",
 "upper": "2000 FT",
 "unit": "Kalibo Tower",
-"freq": "124.200"
+"freq": "124.200",
+"brief": "../visayas/RPVK/"
 },
 {
 "icao": "RPVM",
@@ -6061,7 +6442,8 @@
 "lower": "SFC",
 "upper": "1500 FT",
 "unit": "Mactan Approach",
-"freq": "124.700"
+"freq": "124.700",
+"brief": "../visayas/RPVM/"
 },
 {
 "icao": "RPVM",
@@ -6078,7 +6460,319 @@
 "lower": "SFC",
 "upper": "2000 FT",
 "unit": "Mactan Tower",
-"freq": "118.100"
+"freq": "118.100",
+"brief": "../visayas/RPVM/"
+},
+{
+"icao": "RPVP",
+"name": "Puerto Princesa",
+"type": "CTR",
+"typeName": "Control Zone",
+"geom": "polygon",
+"coords": [
+[
+9.57618,
+118.78245
+],
+[
+9.57422,
+118.76788
+],
+[
+9.57352,
+118.75318
+],
+[
+9.57409,
+118.73849
+],
+[
+9.57592,
+118.7239
+],
+[
+9.57899,
+118.70953
+],
+[
+9.58328,
+118.69548
+],
+[
+9.58877,
+118.68186
+],
+[
+9.59541,
+118.66878
+],
+[
+9.60314,
+118.65634
+],
+[
+9.61191,
+118.64463
+],
+[
+9.62166,
+118.63374
+],
+[
+9.6323,
+118.62374
+],
+[
+9.64376,
+118.61473
+],
+[
+9.65596,
+118.60677
+],
+[
+9.66879,
+118.59991
+],
+[
+9.68216,
+118.59421
+],
+[
+9.69597,
+118.58971
+],
+[
+9.71011,
+118.58646
+],
+[
+9.72448,
+118.58446
+],
+[
+9.73896,
+118.58375
+],
+[
+9.74087,
+118.58382
+],
+[
+9.75345,
+118.58432
+],
+[
+9.76784,
+118.58617
+],
+[
+9.78202,
+118.58928
+],
+[
+9.79587,
+118.59363
+],
+[
+9.8093,
+118.5992
+],
+[
+9.82219,
+118.60593
+],
+[
+9.83446,
+118.61377
+],
+[
+9.84601,
+118.62267
+],
+[
+9.85675,
+118.63257
+],
+[
+9.8666,
+118.64337
+],
+[
+9.87549,
+118.65501
+],
+[
+9.88334,
+118.66738
+],
+[
+9.89009,
+118.6804
+],
+[
+9.89571,
+118.69398
+],
+[
+9.90013,
+118.708
+],
+[
+9.90334,
+118.72236
+],
+[
+9.9053,
+118.73695
+],
+[
+9.906,
+118.75165
+],
+[
+9.90543,
+118.76636
+],
+[
+9.9036,
+118.78097
+],
+[
+9.90053,
+118.79535
+],
+[
+9.89623,
+118.80941
+],
+[
+9.89073,
+118.82304
+],
+[
+9.88409,
+118.83612
+],
+[
+9.87635,
+118.84857
+],
+[
+9.86757,
+118.86029
+],
+[
+9.85782,
+118.87119
+],
+[
+9.84717,
+118.88117
+],
+[
+9.8357,
+118.89018
+],
+[
+9.8235,
+118.89814
+],
+[
+9.81067,
+118.90499
+],
+[
+9.79729,
+118.91068
+],
+[
+9.78348,
+118.91516
+],
+[
+9.76933,
+118.9184
+],
+[
+9.75496,
+118.92039
+],
+[
+9.74047,
+118.92109
+],
+[
+9.72598,
+118.9205
+],
+[
+9.7116,
+118.91864
+],
+[
+9.69743,
+118.91552
+],
+[
+9.68358,
+118.91115
+],
+[
+9.67016,
+118.90558
+],
+[
+9.65726,
+118.89883
+],
+[
+9.645,
+118.89098
+],
+[
+9.63346,
+118.88208
+],
+[
+9.62273,
+118.87218
+],
+[
+9.61288,
+118.86138
+],
+[
+9.60401,
+118.84975
+],
+[
+9.59616,
+118.83738
+],
+[
+9.58941,
+118.82436
+],
+[
+9.5838,
+118.8108
+],
+[
+9.57938,
+118.79679
+],
+[
+9.57618,
+118.78245
+]
+],
+"class": "D",
+"lower": "SFC",
+"upper": "1500 FT",
+"unit": "Puerto Princesa Approach",
+"freq": "122.000",
+"brief": "../visayas/RPVP/"
 },
 {
 "icao": "RPVP",
@@ -6095,7 +6789,8 @@
 "lower": "SFC",
 "upper": "2000 FT",
 "unit": "Puerto Princesa Tower",
-"freq": "118.100"
+"freq": "118.100",
+"brief": "../visayas/RPVP/"
 },
 {
 "icao": "RPVR",
@@ -6401,7 +7096,8 @@
 "lower": "SFC",
 "upper": "1500 FT",
 "unit": "Roxas Tower",
-"freq": "118.500"
+"freq": "118.500",
+"brief": "../visayas/RPVR/"
 },
 {
 "icao": "RPVR",
@@ -6418,24 +7114,8 @@
 "lower": "SFC",
 "upper": "2000 FT",
 "unit": "Roxas Tower",
-"freq": "118.500"
-},
-{
-"icao": "RPVS",
-"name": "Antique (San Jose)",
-"type": "AAZ",
-"typeName": "Aerodrome Advisory Zone",
-"geom": "circle",
-"center": [
-10.7681,
-121.9322
-],
-"radiusNm": 5.0,
-"class": "G",
-"lower": "SFC",
-"upper": "2000 FT",
-"unit": "Antique Radio",
-"freq": "127.100"
+"freq": "118.500",
+"brief": "../visayas/RPVR/"
 },
 {
 "icao": "RPVU",
@@ -6457,19 +7137,20 @@
 {
 "icao": "RPVV",
 "name": "Busuanga (Coron)",
-"type": "AAZ",
-"typeName": "Aerodrome Advisory Zone",
+"type": "ATZ",
+"typeName": "Aerodrome Traffic Zone",
 "geom": "circle",
 "center": [
 12.1219,
 120.1008
 ],
 "radiusNm": 5.0,
-"class": "G",
+"class": "B",
 "lower": "SFC",
 "upper": "2000 FT",
-"unit": "Busuanga Radio",
-"freq": "123.200"
+"unit": "Busuanga Tower",
+"freq": "126.700",
+"brief": "../visayas/RPVV/"
 }
 ]
 }

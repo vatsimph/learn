@@ -3,7 +3,7 @@
 
 Covers every airport that can be staffed on the VATPHIL network (from
 VoiceChannels.txt), not just briefing airports:
-  * CTR  -> real polygon from the sector file (2609.ese SECTOR/SECTORLINE)
+  * CTR  -> real polygon from the sector file (latest NNNN.ese SECTOR/SECTORLINE)
   * ATZ  -> 5 NM circle for every tower (Class B, SFC-2000)
   * AAZ  -> 5 NM circle for every Radio/FSS (Class G, SFC-2000)
 Aerodrome coordinates come from the sector file's [AIRPORT] block; names from
@@ -14,8 +14,12 @@ import re, json, os, datetime
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 SF   = os.path.join(ROOT, "..", "..", "VATPHIL-Sector-Files")
-ESE  = os.path.join(SF, "2609.ese")
-SCT  = os.path.join(SF, "2609.sct")
+import glob
+# newest AIRAC sector file pair (e.g. 2612.ese / 2612.sct)
+_latest = sorted(glob.glob(os.path.join(SF, "[0-9][0-9][0-9][0-9].ese")))[-1]
+AIRAC = os.path.basename(_latest)[:4]
+ESE  = os.path.join(SF, AIRAC + ".ese")
+SCT  = os.path.join(SF, AIRAC + ".sct")
 VC   = os.path.join(SF, "RPHI", "Settings", "VoiceChannels.txt")
 
 def dms(s):
@@ -38,6 +42,13 @@ for line in open(VC, encoding="utf-8", errors="ignore"):
     if m:
         vc.setdefault(m.group(1), {})[m.group(2)] = (m.group(3).strip(), m.group(4))
 
+# VATPHIL positions that differ from VoiceChannels.txt (callsign suffix -> (name, freq)); None removes one
+VC_OVERRIDE = {"RPMG": {"TWR": ("Dipolog Tower", "123.800"), "R_TWR": None}}
+for ic, ov in VC_OVERRIDE.items():
+    for k, v in ov.items():
+        if v is None: vc.get(ic, {}).pop(k, None)
+        else: vc.setdefault(ic, {})[k] = v
+
 def strip_cs(nm):
     return re.sub(r'\s+(Control Tower|Tower|Radio|Approach|Ground|Delivery|ATIS)$', '', nm).strip()
 
@@ -49,11 +60,14 @@ for ic, f in vc.items():
                 names[ic] = strip_cs(f[k][0]); break
         names.setdefault(ic, ic)
 
+# VATPHIL naming conventions that differ from VoiceChannels.txt
+UNIT_NAME = {("RPMY", "APP"): "Laguindingan Approach"}
+
 def unit(icao, kinds):
     f = vc.get(icao, {})
     for k in kinds:
         if k in f:
-            return f[k]
+            return (UNIT_NAME.get((icao, k), f[k][0]), f[k][1])
     return (None, None)
 
 # --- coordinates from the sector file [AIRPORT] block ---
@@ -92,12 +106,32 @@ for ln in raw.splitlines():
     elif ln.startswith("SECTOR:") or ln.startswith("CIRCLE_SECTORLINE:"):
         cur = None
 
+def _close(a, b, tol=1e-4):
+    return abs(a[0] - b[0]) < tol and abs(a[1] - b[1]) < tol
+
+def chain(ids):
+    """Join a BORDER's sector lines end-to-end (reversing where needed) into one ring."""
+    segs = [list(slines[i]) for i in (ids or []) if slines.get(i)]
+    if not segs: return []
+    ring = segs.pop(0)
+    while segs:
+        t = ring[-1]
+        d, k, rev = min(((h[0]-t[0])**2 + (h[1]-t[1])**2, k, rev)
+                        for k, sg in enumerate(segs) for rev, h in ((False, sg[0]), (True, sg[-1])))
+        sg = segs.pop(k)
+        if rev: sg = sg[::-1]
+        ring += sg[1:] if _close(sg[0], t) else sg
+    if not _close(ring[0], ring[-1]): ring.append(ring[0])
+    return ring
+
 ctr_poly = {}
 def flush(block):
     if not block: return
     m = re.match(r'^(RP[A-Z]{2}) CTR$', block["name"])
-    if m and block["border"] in slines and len(slines[block["border"]]) >= 3:
-        ctr_poly[m.group(1)] = {"coords": slines[block["border"]], "ceil": block["ceil"]}
+    if m:
+        ring = chain(block["border"])
+        if len(ring) >= 3:
+            ctr_poly[m.group(1)] = {"coords": ring, "ceil": block["ceil"]}
 block = None
 for ln in raw.splitlines():
     if ln.startswith("SECTOR:"):
@@ -109,7 +143,7 @@ for ln in raw.splitlines():
             ceil = int(tail[2]) if len(tail) >= 3 and tail[2].isdigit() else None
             block = {"name": name, "ceil": ceil, "border": None}
     elif block and ln.startswith("BORDER:") and block["border"] is None:
-        block["border"] = ln.split(":", 1)[1].strip()
+        block["border"] = [x.strip() for x in ln.split(":")[1:] if x.strip()]
 flush(block)
 
 # --- build zones ---
@@ -138,8 +172,18 @@ for icao, f in vc.items():
                       "geom": "circle", "center": [round(lat, 5), round(lon, 5)], "radiusNm": 5.0,
                       "class": "G", "lower": "SFC", "upper": "2000 FT", "unit": u[0], "freq": u[1]})
 
+# link each aerodrome to its briefing page when one exists (relative to /briefings/airspace/)
+brief = {}
+for path in glob.glob(os.path.join(ROOT, "docs", "briefings", "*", "RP??", "index.md")):
+    region, icao = path.split(os.sep)[-3:-1]
+    brief[icao] = "../" + region + "/" + icao + "/"
+for z in zones:
+    if z["icao"] in brief: z["brief"] = brief[z["icao"]]
+out_airac = AIRAC
+
 zones.sort(key=lambda z: (z["icao"], {"CTR": 0, "ATZ": 1, "AAZ": 2}[z["type"]]))
-out = {"_about": "Airspace Explorer zones. CTR = polygon from 2609.ese; ATZ/AAZ = 5 NM circles. Coords from 2609.sct [AIRPORT]; freq from VoiceChannels.txt. Covers every staffable VATPHIL airport.",
+out = {"_about": "Airspace Explorer zones. CTR = polygon from " + AIRAC + ".ese; ATZ/AAZ = 5 NM circles. Coords from " + AIRAC + ".sct [AIRPORT]; freq from VoiceChannels.txt. Covers every staffable VATPHIL airport.",
+       "airac": out_airac,
        "generated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
        "zones": zones}
 json.dump(out, open(os.path.join(ROOT, "docs/assets/data/airspace_zones.json"), "w"), ensure_ascii=False, indent=0)

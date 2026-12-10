@@ -12,7 +12,8 @@ Output: docs/assets/data/acc_sectors.json
 """
 import json, os, re, sys
 
-ESE = "/Users/jacob/Desktop/VATPHIL/VATPHIL-Sector-Files/2609.ese"
+import glob as _g
+ESE = sorted(_g.glob("/Users/jacob/Desktop/VATPHIL/VATPHIL-Sector-Files/[0-9][0-9][0-9][0-9].ese"))[-1]
 OUT = os.path.join(os.path.dirname(__file__), "..", "docs", "assets", "data", "acc_sectors.json")
 
 

@@ -392,6 +392,7 @@ Here you will find aerodrome briefings for the airports within the Philippines. 
     { icao: "RPUN", name: "Naga",                 type: "Principal Class 1", lat: 13.5850, lon: 123.2708, region: "luzon"    },
     { icao: "RPUB", name: "Baguio (Loakan)",      type: "Principal Class 2", lat: 16.3750, lon: 120.6189, region: "luzon"    },
     { icao: "RPUS", name: "San Fernando",         type: "Community",         lat: 16.5956, lon: 120.3033, region: "luzon"    },
+    { icao: "RPMG", name: "Dipolog",              type: "Principal Class 1", lat:  8.6019, lon: 123.3419, region: "mindanao" },
     { icao: "RPMD", name: "Francisco Bangoy",     type: "International",     lat:  7.1255, lon: 125.6458, region: "mindanao" },
     { icao: "RPMR", name: "Gen. Santos (Tambler)", type: "Principal Class 1", lat:  6.0581, lon: 125.0961, region: "mindanao" },
     { icao: "RPMY", name: "Laguindingan",         type: "Principal Class 1", lat:  8.6122, lon: 124.4564, region: "mindanao" },
@@ -958,6 +959,8 @@ Here you will find aerodrome briefings for the airports within the Philippines. 
     [RPMD →](https://learn.vatphil.com/briefings/mindanao/RPMD/)
 
     [RPME →](https://learn.vatphil.com/briefings/mindanao/RPME/)
+
+    [RPMG →](https://learn.vatphil.com/briefings/mindanao/RPMG/)
 
     [RPMH →](https://learn.vatphil.com/briefings/mindanao/RPMH/)
 

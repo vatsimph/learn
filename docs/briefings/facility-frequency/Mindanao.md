@@ -22,7 +22,7 @@
 ## RPMG - Dipolog Airport
 | Callsign | Position | Frequency |
 | --- | --- | --- |
-| **RPMG_R_TWR** | Dipolog Radio | 122.100 MHz |
+| **RPMG_TWR** | Dipolog Tower | 123.800 MHz |
 
 ## RPMJ - Jolo Airport
 | Callsign | Position | Frequency |
@@ -32,7 +32,7 @@
 ## RPMO - Ozamis Airport
 | Callsign | Position | Frequency |
 | --- | --- | --- |
-| **RPMG_R_TWR** | Dipolog Radio | 124.100 MHz |
+| **RPMO_R_TWR** | Ozamis Radio | 124.100 MHz |
 
 ## RPMP - Pagadian Airport
 | Callsign | Position | Frequency |
