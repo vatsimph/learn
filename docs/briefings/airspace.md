@@ -149,6 +149,7 @@ Classes of airspace in the Manila FIR, as published in the AIP.
 .ax-tags span { font-size:.56rem; font-weight:800; padding:2px 5px; border-radius:4px; color:var(--c); background:color-mix(in srgb, var(--c) 14%, transparent); letter-spacing:.03em; }
 .ax-none { padding:16px 8px; font-size:.72rem; color:var(--ax-muted); }
 
+.ax-map path.leaflet-interactive:focus { outline: none; }
 /* map labels + hover tips */
 .ax-lbl { font-size:.62rem; font-weight:800; color:#eef3f8; letter-spacing:.05em; white-space:nowrap; text-shadow:0 0 3px #000,0 0 3px #000,0 0 2px #000; width:auto !important; height:auto !important; margin-left:7px; margin-top:-7px; pointer-events:none; }
 .ax-tip { background:rgba(18,22,29,.94); border:1px solid rgba(255,255,255,.12); color:#eef2f6; font-size:.68rem; font-weight:600; padding:3px 8px; border-radius:6px; box-shadow:0 4px 14px rgba(0,0,0,.35); }
