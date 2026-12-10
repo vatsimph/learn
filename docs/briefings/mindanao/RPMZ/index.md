@@ -35,46 +35,6 @@
 <div class="metar-card" id="metar-card-RPMZ" style="display:none;"></div>
 </div>
 
-<script>
-(function () {
-  var ICAO = "RPMZ";
-  var loadingEl = document.getElementById("metar-loading-" + ICAO);
-  var cardEl    = document.getElementById("metar-card-" + ICAO);
-
-  function render(metar) {
-    cardEl.innerHTML = '<div class="metar-raw">' + metar + '</div>';
-    cardEl.style.display = "";
-    loadingEl.style.display = "none";
-  }
-
-  function renderError(msg) {
-    cardEl.innerHTML = '<div class="metar-raw" style="color:#b71c1c;">' + msg + '</div>';
-    cardEl.style.display = "";
-    loadingEl.style.display = "none";
-  }
-
-  function fetchMetar() {
-    fetch("https://metar.vatsim.net/" + ICAO + "?format=json")
-      .then(function(r) {
-        if (!r.ok) throw new Error("HTTP " + r.status);
-        return r.json();
-      })
-      .then(function(data) {
-        if (!data || !data.length || !data[0].metar) {
-          renderError("No METAR available for " + ICAO + ".");
-          return;
-        }
-        render(data[0].metar);
-      })
-      .catch(function(e) {
-        renderError(e.message || "Network error.");
-      });
-  }
-
-  fetchMetar();
-  setInterval(fetchMetar, 5000);
-})();
-</script>
 
 ## General
 Zamboanga International Airport (RPMZ), also known as Zamboanga Airport, is a Class 1 principal airport located in Baliwasan, Zamboanga City, about 3 KM northwest of the city. It has a single runway (09/27) and serves domestic and international passenger and cargo flights, as well as general and military aviation.

@@ -23,23 +23,6 @@
 <div class="metar-card" id="metar-card-RPUT" style="display:none;"></div>
 </div>
 
-<script>
-(function () {
-  var ICAO = "RPUT";
-  var loadingEl = document.getElementById("metar-loading-" + ICAO);
-  var cardEl    = document.getElementById("metar-card-" + ICAO);
-  function render(metar) { cardEl.innerHTML = '<div class="metar-raw">' + metar + '</div>'; cardEl.style.display = ""; loadingEl.style.display = "none"; }
-  function renderError(msg) { cardEl.innerHTML = '<div class="metar-raw" style="color:#b71c1c;">' + msg + '</div>'; cardEl.style.display = ""; loadingEl.style.display = "none"; }
-  function fetchMetar() {
-    fetch("https://metar.vatsim.net/" + ICAO + "?format=json")
-      .then(function(r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
-      .then(function(data) { if (!data || !data.length || !data[0].metar) { renderError("No METAR available for " + ICAO + "."); return; } render(data[0].metar); })
-      .catch(function(e) { renderError(e.message || "Network error."); });
-  }
-  fetchMetar();
-  setInterval(fetchMetar, 5000);
-})();
-</script>
 
 ## General
 Tuguegarao Airport (RPUT) is a Principal Class 1 airport serving Tuguegarao City, the capital of Cagayan, in the Cagayan Valley region of northern Luzon. It has a single runway (17/35) and handles domestic passenger flights and general aviation.

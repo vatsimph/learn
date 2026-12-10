@@ -23,23 +23,6 @@
 <div class="metar-card" id="metar-card-RPUX" style="display:none;"></div>
 </div>
 
-<script>
-(function () {
-  var ICAO = "RPUX";
-  var loadingEl = document.getElementById("metar-loading-" + ICAO);
-  var cardEl    = document.getElementById("metar-card-" + ICAO);
-  function render(metar) { cardEl.innerHTML = '<div class="metar-raw">' + metar + '</div>'; cardEl.style.display = ""; loadingEl.style.display = "none"; }
-  function renderError(msg) { cardEl.innerHTML = '<div class="metar-raw" style="color:#b71c1c;">' + msg + '</div>'; cardEl.style.display = ""; loadingEl.style.display = "none"; }
-  function fetchMetar() {
-    fetch("https://metar.vatsim.net/" + ICAO + "?format=json")
-      .then(function(r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
-      .then(function(data) { if (!data || !data.length || !data[0].metar) { renderError("No METAR available for " + ICAO + "."); return; } render(data[0].metar); })
-      .catch(function(e) { renderError(e.message || "Network error."); });
-  }
-  fetchMetar();
-  setInterval(fetchMetar, 5000);
-})();
-</script>
 
 ## General
 Plaridel Airport (RPUX) is a community airport in Barangay Lumang Bayan, Plaridel, Bulacan, in Central Luzon just north of Manila. It is one of the country's busiest **general-aviation and flight-training** fields, home to several flying schools, and has a single runway (17/35).

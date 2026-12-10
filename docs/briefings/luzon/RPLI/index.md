@@ -35,46 +35,6 @@
 <div class="metar-card" id="metar-card-RPLI" style="display:none;"></div>
 </div>
 
-<script>
-(function () {
-  var ICAO = "RPLI";
-  var loadingEl = document.getElementById("metar-loading-" + ICAO);
-  var cardEl    = document.getElementById("metar-card-" + ICAO);
-
-  function render(metar) {
-    cardEl.innerHTML = '<div class="metar-raw">' + metar + '</div>';
-    cardEl.style.display = "";
-    loadingEl.style.display = "none";
-  }
-
-  function renderError(msg) {
-    cardEl.innerHTML = '<div class="metar-raw" style="color:#b71c1c;">' + msg + '</div>';
-    cardEl.style.display = "";
-    loadingEl.style.display = "none";
-  }
-
-  function fetchMetar() {
-    fetch("https://metar.vatsim.net/" + ICAO + "?format=json")
-      .then(function(r) {
-        if (!r.ok) throw new Error("HTTP " + r.status);
-        return r.json();
-      })
-      .then(function(data) {
-        if (!data || !data.length || !data[0].metar) {
-          renderError("No METAR available for " + ICAO + ".");
-          return;
-        }
-        render(data[0].metar);
-      })
-      .catch(function(e) {
-        renderError(e.message || "Network error.");
-      });
-  }
-
-  fetchMetar();
-  setInterval(fetchMetar, 5000);
-})();
-</script>
 
 ## General
 Laoag International Airport (RPLI) is located in Laoag City, Ilocos Norte, in the far north of Luzon. It serves the Ilocos Region with domestic flights and occasional international charters, and has a single runway (01/19).

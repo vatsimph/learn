@@ -35,46 +35,6 @@
 <div class="metar-card" id="metar-card-RPLL" style="display:none;"></div>
 </div>
 
-<script>
-(function () {
-  var ICAO = "RPLL";
-  var loadingEl = document.getElementById("metar-loading-" + ICAO);
-  var cardEl    = document.getElementById("metar-card-" + ICAO);
-
-  function render(metar) {
-    cardEl.innerHTML = '<div class="metar-raw">' + metar + '</div>';
-    cardEl.style.display = "";
-    loadingEl.style.display = "none";
-  }
-
-  function renderError(msg) {
-    cardEl.innerHTML = '<div class="metar-raw" style="color:#b71c1c;">' + msg + '</div>';
-    cardEl.style.display = "";
-    loadingEl.style.display = "none";
-  }
-
-  function fetchMetar() {
-    fetch("https://metar.vatsim.net/" + ICAO + "?format=json")
-      .then(function(r) {
-        if (!r.ok) throw new Error("HTTP " + r.status);
-        return r.json();
-      })
-      .then(function(data) {
-        if (!data || !data.length || !data[0].metar) {
-          renderError("No METAR available for " + ICAO + ".");
-          return;
-        }
-        render(data[0].metar);
-      })
-      .catch(function(e) {
-        renderError(e.message || "Network error.");
-      });
-  }
-
-  fetchMetar();
-  setInterval(fetchMetar, 5000);
-})();
-</script>
 
 ## General
 The Ninoy Aquino International Airport has 2 Runways, 4 passenger terminals, 2 general aviation areas, 1 military airbase, 1 maintenance hangar, and 1 presidential ramp.

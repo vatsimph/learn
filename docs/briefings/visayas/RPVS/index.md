@@ -23,23 +23,6 @@
 <div class="metar-card" id="metar-card-RPVS" style="display:none;"></div>
 </div>
 
-<script>
-(function () {
-  var ICAO = "RPVS";
-  var loadingEl = document.getElementById("metar-loading-" + ICAO);
-  var cardEl    = document.getElementById("metar-card-" + ICAO);
-  function render(metar) { cardEl.innerHTML = '<div class="metar-raw">' + metar + '</div>'; cardEl.style.display = ""; loadingEl.style.display = "none"; }
-  function renderError(msg) { cardEl.innerHTML = '<div class="metar-raw" style="color:#b71c1c;">' + msg + '</div>'; cardEl.style.display = ""; loadingEl.style.display = "none"; }
-  function fetchMetar() {
-    fetch("https://metar.vatsim.net/" + ICAO + "?format=json")
-      .then(function(r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
-      .then(function(data) { if (!data || !data.length || !data[0].metar) { renderError("No METAR available for " + ICAO + "."); return; } render(data[0].metar); })
-      .catch(function(e) { renderError(e.message || "Network error."); });
-  }
-  fetchMetar();
-  setInterval(fetchMetar, 5000);
-})();
-</script>
 
 ## General
 Antique Airport (RPVS), also known as Evelio Javier Airport, is a Principal Class 2 airport in San Jose de Buenavista, the capital of Antique province on the island of Panay, Western Visayas. It has a single runway (18/36) and serves domestic flights and general aviation.
