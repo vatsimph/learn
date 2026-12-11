@@ -43,6 +43,27 @@ jobs:
           mkdir -p .notam-cache && cp docs/assets/data/notams.json .notam-cache/
         continue-on-error: true
         timeout-minutes: 15
+      # If the refresh failed, deploy the last good snapshot from the cache
+      # (usually an hour old) rather than the one committed to the repo, which
+      # can be months old. Whichever of the two is newer wins.
+      - name: Fall back to last good NOTAMs
+        if: steps.notams.outcome == 'failure'
+        run: |
+          python - <<'EOF'
+          import json, os, shutil
+          cached, committed = ".notam-cache/notams.json", "docs/assets/data/notams.json"
+          def gen(p):
+              try:
+                  return json.load(open(p, encoding="utf-8")).get("generated") or ""
+              except Exception:
+                  return ""
+          c, r = gen(cached), gen(committed)
+          if c and c > r:
+              shutil.copyfile(cached, committed)
+              print("::warning::NOTAM refresh failed; deploying the cached snapshot from %s" % c)
+          else:
+              print("::warning::NOTAM refresh failed and no newer cached snapshot; deploying the committed one from %s" % (r or "unknown"))
+          EOF
       # Chart lists for the briefing chart pickers, read from vatphil.com/charts
       # so added / renamed / removed charts appear on the next run. On failure
       # the committed lists are deployed unchanged.
