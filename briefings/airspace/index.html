@@ -1,0 +1,4263 @@
+<!DOCTYPE html><html lang="en" class="no-js"><head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+        <meta name="author" content="Jacob Allen, Juan Carlos. Inspired by Kenzo Tayko, Emilio Perez and Michael Uy">
+      
+      
+        <link rel="canonical" href="https://learn.vatphil.com/briefings/airspace/">
+      
+      
+        <link rel="prev" href="../live-traffic/">
+      
+      
+        <link rel="next" href="../notams/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/img/favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Airspace Explorer - Philippines vACC Knowledge Base</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+  
+  
+  
+  
+  <style>:root{--md-annotation-icon:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20d%3D%22M22%2012a10%2010%200%200%201-10%2010A10%2010%200%200%201%202%2012%2010%2010%200%200%201%2012%202a10%2010%200%200%201%2010%2010M6%2013h8l-3.5%203.5%201.42%201.42L17.84%2012l-5.92-5.92L10.5%207.5%2014%2011H6z%22/%3E%3C/svg%3E');}</style>
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Mulish:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Mulish";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/vatphil.css">
+    
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  
+
+
+  
+  
+
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-779QHKRL0K"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-779QHKRL0K",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-779QHKRL0K",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
+  
+    <script>"undefined"!=typeof __md_analytics&&__md_analytics()</script>
+  
+
+    
+    
+  <link href="../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="vatphil" data-md-color-primary="indigo" data-md-color-accent="amber">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#airspace-explorer" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+      <div data-md-color-scheme="default" data-md-component="outdated" hidden="">
+        
+      </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Philippines vACC Knowledge Base" class="md-header__button md-logo" aria-label="Philippines vACC Knowledge Base" data-md-component="logo">
+      
+  <img src="../../assets/img/vatphil-wlogo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Philippines vACC Knowledge Base
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Airspace Explorer
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="vatphil" data-md-color-primary="indigo" data-md-color-accent="amber" aria-hidden="true" type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard="" data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"></path></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Welcome
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Briefings
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../classroom/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Classroom
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden="">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Philippines vACC Knowledge Base" class="md-nav__button md-logo" aria-label="Philippines vACC Knowledge Base" data-md-component="logo">
+      
+  <img src="../../assets/img/vatphil-wlogo.png" alt="logo">
+
+    </a>
+    Philippines vACC Knowledge Base
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix="">
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Welcome
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked="">
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Briefings
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Briefings
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../live-traffic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Live Traffic
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Airspace Explorer
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Airspace Explorer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#airspace-classification" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Airspace classification
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../notams/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    NOTAMs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../charts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Charts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../routes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Routes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../flight-generator/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Random Flight Generator
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../manilacontrol/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPHI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_9">
+        
+          
+          <label class="md-nav__link" for="__nav_2_9" id="__nav_2_9_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Luzon
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Luzon
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../luzon/RPLB/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPLB
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../luzon/RPLC/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPLC
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../luzon/RPLI/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPLI
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../luzon/RPLK/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPLK
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../luzon/RPLL/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPLL
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../luzon/RPUB/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPUB
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../luzon/RPUN/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPUN
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../luzon/RPUO/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPUO
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../luzon/RPUS/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPUS
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../luzon/RPUT/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPUT
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../luzon/RPUV/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPUV
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../luzon/RPUW/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPUW
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../luzon/RPUX/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPUX
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../luzon/RPUY/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPUY
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_10">
+        
+          
+          <label class="md-nav__link" for="__nav_2_10" id="__nav_2_10_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Visayas
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_10_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_10">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Visayas
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../visayas/RPSB/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPSB
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../visayas/RPSP/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPSP
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../visayas/RPSV/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPSV
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../visayas/RPVA/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPVA
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../visayas/RPVB/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPVB
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../visayas/RPVD/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPVD
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../visayas/RPVE/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPVE
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../visayas/RPVF/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPVF
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../visayas/RPVI/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPVI
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../visayas/RPVJ/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPVJ
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../visayas/RPVK/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPVK
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../visayas/RPVM/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPVM
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../visayas/RPVP/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPVP
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../visayas/RPVR/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPVR
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../visayas/RPVS/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPVS
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../visayas/RPVV/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPVV
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../visayas/RPVW/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPVW
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../visayas/RPVZ/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPVZ
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_11">
+        
+          
+          <label class="md-nav__link" for="__nav_2_11" id="__nav_2_11_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mindanao
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_11_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_11">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Mindanao
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../mindanao/RPMD/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPMD
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../mindanao/RPME/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPME
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../mindanao/RPMG/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPMG
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../mindanao/RPMH/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPMH
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../mindanao/RPMR/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPMR
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../mindanao/RPMS/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPMS
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../mindanao/RPMY/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPMY
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../mindanao/RPMZ/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPMZ
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../mindanao/RPNS/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RPNS
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../classroom/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Classroom
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden="">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#airspace-classification" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Airspace classification
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+  
+
+
+
+  
+  
+
+
+<h1 id="airspace-explorer">Airspace Explorer<a class="headerlink" href="#airspace-explorer" title="Permanent link">¶</a></h1>
+<p>Every control zone, traffic zone, advisory zone and terminal area in the Manila <abbr title="Flight Information Region">FIR</abbr>, built from the current VATPHIL sector file. Search for an aerodrome or click any area for its class, vertical limits and controlling frequency. Link straight to an aerodrome with <code>#RPUY</code> on the end of this page's address.</p>
+<div id="ax-root">
+<div class="ax-stats" id="ax-stats" aria-live="polite"></div>
+<div class="ax-toolbar">
+  <label class="ax-search">
+    <span class="ax-vh">Search aerodromes</span>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 0 1 5.9 12.1l4.7 4.7-1.4 1.4-4.7-4.7A7.5 7.5 0 1 1 10.5 3Zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11Z"></path></svg>
+    <input id="ax-q" type="search" placeholder="ICAO, name or frequency" autocomplete="off" spellcheck="false">
+  </label>
+  <div class="ax-layers" id="ax-layers" role="group" aria-label="Map layers"></div>
+</div>
+<div class="ax-shell">
+  <div class="ax-mapwrap">
+    <div id="airspace-map" class="ax-map" role="region" aria-label="Map of Manila FIR airspace"></div>
+    <button type="button" class="ax-reset" id="ax-reset" aria-label="Reset map view">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5V2L7 6l5 4V7a5 5 0 1 1-5 5H5a7 7 0 1 0 7-7Z"></path></svg>
+      <span>Whole FIR</span>
+    </button>
+  </div>
+  <aside class="ax-panel" aria-label="Airspace details">
+    <div class="ax-detail" id="ax-detail">
+      <p class="ax-empty">Select an aerodrome from the list or click an area on the map to see its airspace stack.</p>
+    </div>
+    <div class="ax-listhead"><span id="ax-count">Aerodromes</span></div>
+    <ul class="ax-list" id="ax-list"></ul>
+  </aside>
+</div>
+</div>
+
+<h2 id="airspace-classification">Airspace classification<a class="headerlink" href="#airspace-classification" title="Permanent link">¶</a></h2>
+<p>Classes of airspace in the Manila <abbr title="Flight Information Region">FIR</abbr>, as published in the AIP.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Class</th>
+<th>Airspace</th>
+<th style="text-align: center;">Levels</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">A</td>
+<td>Manila <abbr title="Flight Information Region">FIR</abbr> Upper Control Area (except special use airspace)</td>
+<td style="text-align: center;">FL200 – <abbr title="Unlimited">UNL</abbr></td>
+</tr>
+<tr>
+<td style="text-align: center;">A</td>
+<td>Oceanic airspace</td>
+<td style="text-align: center;">Lower limit – <abbr title="Unlimited">UNL</abbr></td>
+</tr>
+<tr>
+<td style="text-align: center;">A</td>
+<td>ATS routes outside <abbr title="Terminal Control Area">TMA</abbr></td>
+<td style="text-align: center;"><abbr title="Minimum Enroute Altitude">MEA</abbr> – <abbr title="Unlimited">UNL</abbr></td>
+</tr>
+<tr>
+<td style="text-align: center;">A</td>
+<td>ATS routes inside <abbr title="Terminal Control Area">TMA</abbr> at FL160 and above</td>
+<td style="text-align: center;">FL160 – FL200</td>
+</tr>
+<tr>
+<td style="text-align: center;">D</td>
+<td>ATS routes inside <abbr title="Terminal Control Area">TMA</abbr> below FL160</td>
+<td style="text-align: center;">1500 FT – below FL160</td>
+</tr>
+<tr>
+<td style="text-align: center;">D</td>
+<td><abbr title="Terminal Control Area">TMA</abbr></td>
+<td style="text-align: center;">1500 FT – FL200</td>
+</tr>
+<tr>
+<td style="text-align: center;">D</td>
+<td>Control zones (CTRs)</td>
+<td style="text-align: center;"><abbr title="Surface">SFC</abbr> – upper limit</td>
+</tr>
+<tr>
+<td style="text-align: center;">B</td>
+<td>Aerodrome traffic zones (ATZs)</td>
+<td style="text-align: center;"><abbr title="Surface">SFC</abbr> – upper limit</td>
+</tr>
+<tr>
+<td style="text-align: center;">G</td>
+<td>Aerodrome advisory zones (AAZs)</td>
+<td style="text-align: center;"><abbr title="Surface">SFC</abbr> – upper limit</td>
+</tr>
+<tr>
+<td style="text-align: center;">G</td>
+<td>Uncontrolled airspace</td>
+<td style="text-align: center;">Nil</td>
+</tr>
+</tbody>
+</table>
+<style>
+#ax-root {
+  --ax-radius: 12px;
+  --ax-line: var(--md-default-fg-color--lightest);
+  --ax-surface: var(--md-code-bg-color);
+  --ax-muted: var(--md-default-fg-color--light);
+  --ax-accent: var(--md-accent-fg-color);
+  --ax-ease: cubic-bezier(.2,.7,.2,1);
+  margin-top: 1rem;
+}
+.ax-vh { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+
+/* stat strip */
+.ax-stats { display:flex; flex-wrap:wrap; gap:6px 18px; margin-bottom:.8rem; font-size:.72rem; color:var(--ax-muted); }
+.ax-stats b { color:var(--md-default-fg-color); font-size:.86rem; font-variant-numeric:tabular-nums; margin-right:4px; }
+
+/* toolbar */
+.ax-toolbar { display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-bottom:10px; }
+.ax-search {
+  flex:1 1 240px; display:flex; align-items:center; gap:8px; min-height:42px; padding:0 12px;
+  background:var(--ax-surface); border:1px solid var(--ax-line); border-radius:10px;
+  transition:border-color .15s var(--ax-ease), box-shadow .15s var(--ax-ease);
+}
+.ax-search:focus-within { border-color:var(--ax-accent); box-shadow:0 0 0 3px color-mix(in srgb, var(--ax-accent) 22%, transparent); }
+.ax-search svg { width:18px; height:18px; fill:var(--ax-muted); flex:none; }
+.ax-search input { flex:1; min-width:0; border:0; background:transparent; color:var(--md-default-fg-color); font:inherit; font-size:.8rem; outline:none; padding:10px 0; }
+.ax-layers { display:flex; flex-wrap:wrap; gap:6px; }
+.ax-chip {
+  display:inline-flex; align-items:center; gap:7px; min-height:36px; padding:0 12px 0 10px; cursor:pointer;
+  font:inherit; font-size:.7rem; font-weight:600; color:var(--ax-muted);
+  background:transparent; border:1px solid var(--ax-line); border-radius:999px;
+  transition:background .15s var(--ax-ease), color .15s var(--ax-ease), border-color .15s var(--ax-ease);
+}
+.ax-chip i { width:11px; height:11px; border-radius:3px; border:2px solid var(--c); background:transparent; transition:background .15s; }
+.ax-chip small { font-size:.62rem; font-weight:700; opacity:.7; font-variant-numeric:tabular-nums; }
+.ax-chip[aria-pressed="true"] { color:var(--md-default-fg-color); background:var(--ax-surface); border-color:color-mix(in srgb, var(--c) 55%, transparent); }
+.ax-chip[aria-pressed="true"] i { background:color-mix(in srgb, var(--c) 45%, transparent); }
+.ax-chip:hover { border-color:var(--c); }
+.ax-chip:focus-visible, .ax-row:focus-visible, .ax-reset:focus-visible, .ax-detail a:focus-visible, .ax-x:focus-visible { outline:2px solid var(--ax-accent); outline-offset:2px; }
+
+/* shell */
+.ax-shell { display:grid; grid-template-columns:minmax(0,1fr) 340px; gap:12px; height:min(78vh, 720px); min-height:520px; }
+.ax-mapwrap { position:relative; min-height:0; }
+.ax-map { position:absolute; inset:0; border-radius:var(--ax-radius); border:1px solid var(--ax-line); overflow:hidden; z-index:1; background:#1b1f24; }
+.ax-reset {
+  position:absolute; z-index:500; left:12px; bottom:12px; display:inline-flex; align-items:center; gap:6px; min-height:36px; padding:0 12px;
+  font:inherit; font-size:.68rem; font-weight:700; letter-spacing:.02em; color:#e8edf3; cursor:pointer;
+  background:rgba(22,27,34,.92); border:1px solid rgba(255,255,255,.14); border-radius:8px;
+  transition:background .15s var(--ax-ease);
+}
+.ax-reset:hover { background:rgba(36,43,54,.96); }
+.ax-reset svg { width:15px; height:15px; fill:currentColor; }
+.ax-panel { display:flex; flex-direction:column; min-height:0; border:1px solid var(--ax-line); border-radius:var(--ax-radius); background:var(--md-default-bg-color); overflow:hidden; }
+
+/* detail card */
+.ax-detail { padding:14px 16px; border-bottom:1px solid var(--ax-line); flex:none; max-height:62%; overflow:auto; }
+.ax-empty { margin:0; font-size:.72rem; color:var(--ax-muted); line-height:1.55; }
+.ax-dh { display:flex; align-items:flex-start; justify-content:space-between; gap:8px; }
+.ax-dh h2 { margin:0 !important; font-size:1.05rem !important; font-weight:800; letter-spacing:.01em; line-height:1.2; }
+.ax-dh p { margin:2px 0 0; font-size:.72rem; color:var(--ax-muted); }
+.ax-x { flex:none; width:32px; height:32px; display:grid; place-items:center; border:0; border-radius:8px; background:transparent; color:var(--ax-muted); cursor:pointer; }
+.ax-x:hover { background:var(--ax-surface); color:var(--md-default-fg-color); }
+.ax-x svg { width:16px; height:16px; fill:currentColor; }
+.ax-stack { list-style:none; margin:12px 0 0 !important; padding:0 !important; display:flex; flex-direction:column; gap:8px; }
+.ax-stack li { margin:0 !important; padding:9px 10px; border-radius:9px; background:var(--ax-surface); border-left:3px solid var(--c); }
+.ax-zt { display:flex; align-items:center; gap:7px; font-size:.74rem; font-weight:700; }
+.ax-zt .ax-cls { margin-left:auto; }
+.ax-zm { display:flex; flex-wrap:wrap; gap:2px 12px; margin-top:3px; font-size:.68rem; color:var(--ax-muted); font-variant-numeric:tabular-nums; }
+.ax-zm b { color:var(--md-default-fg-color); font-weight:700; }
+.ax-bar { position:relative; height:5px; margin-top:7px; border-radius:3px; background:color-mix(in srgb, var(--md-default-fg-color) 8%, transparent); }
+.ax-bar span { position:absolute; top:0; bottom:0; border-radius:3px; background:var(--c); }
+.ax-scale { display:flex; justify-content:space-between; margin-top:6px; font-size:.58rem; color:var(--ax-muted); font-variant-numeric:tabular-nums; }
+.ax-cls { display:inline-block; font-size:.6rem; font-weight:800; line-height:1; padding:4px 6px; border-radius:5px; color:#fff; letter-spacing:.03em; }
+.ax-brief { display:inline-flex; align-items:center; gap:5px; margin-top:12px; font-size:.72rem; font-weight:700; }
+
+#ax-root ul.ax-stack, #ax-root ul.ax-list { list-style:none !important; }
+#ax-root ul.ax-stack > li, #ax-root ul.ax-list > li { list-style:none !important; margin-left:0 !important; }
+#ax-root ul.ax-stack > li::marker, #ax-root ul.ax-list > li::marker { content:""; }
+/* aerodrome list */
+.ax-listhead { flex:none; padding:10px 16px 6px; font-size:.62rem; font-weight:800; letter-spacing:.08em; text-transform:uppercase; color:var(--ax-muted); }
+.ax-list { list-style:none; margin:0 !important; padding:0 8px 8px !important; overflow:auto; flex:1; min-height:0; }
+.ax-list li { margin:0 !important; }
+.ax-row {
+  width:100%; display:grid; grid-template-columns:3.4em 1fr auto; align-items:center; gap:10px; min-height:44px; padding:6px 8px;
+  border:0; border-radius:8px; background:transparent; color:inherit; font:inherit; text-align:left; cursor:pointer;
+  transition:background .12s var(--ax-ease);
+}
+.ax-row:hover { background:var(--ax-surface); }
+.ax-row[aria-current="true"] { background:color-mix(in srgb, var(--ax-accent) 16%, transparent); }
+.ax-row .ic { white-space:nowrap; font-size:.74rem; font-weight:800; letter-spacing:.03em; }
+.ax-row .nm { font-size:.72rem; color:var(--ax-muted); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.ax-tags { display:flex; gap:3px; }
+.ax-tags span { font-size:.56rem; font-weight:800; padding:2px 5px; border-radius:4px; color:var(--c); background:color-mix(in srgb, var(--c) 14%, transparent); letter-spacing:.03em; }
+.ax-none { padding:16px 8px; font-size:.72rem; color:var(--ax-muted); }
+
+.ax-map path.leaflet-interactive:focus { outline: none; }
+/* map labels + hover tips */
+.ax-lbl { font-size:.62rem; font-weight:800; color:#eef3f8; letter-spacing:.05em; white-space:nowrap; text-shadow:0 0 3px #000,0 0 3px #000,0 0 2px #000; width:auto !important; height:auto !important; margin-left:7px; margin-top:-7px; pointer-events:none; }
+.ax-tip { background:rgba(18,22,29,.94); border:1px solid rgba(255,255,255,.12); color:#eef2f6; font-size:.68rem; font-weight:600; padding:3px 8px; border-radius:6px; box-shadow:0 4px 14px rgba(0,0,0,.35); }
+.ax-tip::before { display:none; }
+.ax-map .leaflet-bar { border:1px solid rgba(255,255,255,.14) !important; border-radius:8px; overflow:hidden; box-shadow:none; }
+.ax-map .leaflet-bar a { background:rgba(22,27,34,.92); color:#e8edf3; border-color:rgba(255,255,255,.12); width:34px; height:34px; line-height:34px; }
+.ax-map .leaflet-bar a:hover { background:rgba(36,43,54,.96); }
+.ax-map .leaflet-control-attribution { background:rgba(22,27,34,.75); color:#aab4c0; font-size:.55rem; }
+.ax-map .leaflet-control-attribution a { color:#cfd8e2; }
+
+@media (max-width: 960px) {
+  .ax-shell { grid-template-columns:1fr; height:auto; min-height:0; }
+  .ax-mapwrap { height:62vh; min-height:380px; }
+  .ax-panel { max-height:none; }
+  .ax-detail { max-height:none; }
+  .ax-list { max-height:360px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #ax-root * { transition:none !important; }
+}
+</style>
+
+<script>
+(function () {
+  // layer colours  [stroke/fill]
+  var COL = { tma:"#a883ff", CTR:"#f0953e", ATZ:"#5a9bed", AAZ:"#44c07d", sector:"#e6c25a", fir:"#c3ccd6" };
+  var CLSCOL = { A:"#b03a3a", B:"#2f6fb0", C:"#2f8f8f", D:"#6a4ea8", E:"#6b7280", F:"#6b7280", G:"#3f8f55" };
+  var LAYERS = [
+    { key:"CTR", label:"Control zones", on:true },
+    { key:"ATZ", label:"Traffic zones", on:true },
+    { key:"AAZ", label:"Advisory zones", on:true },
+    { key:"tma", label:"Terminal areas", on:true },
+    { key:"sector", label:"ACC sectors", on:false }
+  ];
+  var TYPE_NAME = { tma:"Terminal Control Area", CTR:"Control Zone", ATZ:"Aerodrome Traffic Zone", AAZ:"Aerodrome Advisory Zone" };
+  var REDUCED = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var FIR_VIEW = { center:[12.6, 122.9], zoom:6 };
+
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[c]; }); }
+  function cls(c) { return '<span class="ax-cls" style="background:' + (CLSCOL[c] || "#6b7280") + '">Class ' + esc(c) + '</span>'; }
+  // altitude string -> feet, for the vertical-profile bar
+  function ft(s) {
+    if (!s || /SFC|GND/i.test(s)) return 0;
+    var m = /FL\s*(\d+)/i.exec(s); if (m) return +m[1] * 100;
+    m = /([\d,]+)/.exec(s); return m ? +m[1].replace(/,/g, "") : 0;
+  }
+  var TOP = 20000;
+  function pos(f) { return Math.sqrt(Math.min(f, TOP) / TOP) * 100; }   // sqrt scale keeps low zones readable
+
+  function run() {
+    var L = window.L, el = document.getElementById("airspace-map");
+    if (!L || !el || el._leaflet_id) return;
+
+    var map = L.map(el, { center:FIR_VIEW.center, zoom:FIR_VIEW.zoom, zoomControl:true, attributionControl:true, zoomSnap:0.5 });
+    map.zoomControl.setPosition("topright");
+    L.tileLayer("https://services.arcgisonline.com/arcgis/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+      { attribution:'Tiles &copy; <a href="https://www.esri.com/">Esri</a>', maxZoom:16 }).addTo(map);
+
+    var groups = { fir:L.layerGroup().addTo(map), sector:L.layerGroup(), tma:L.layerGroup(), CTR:L.layerGroup(), ATZ:L.layerGroup(), AAZ:L.layerGroup() };
+    var labels = L.layerGroup();
+    var byIcao = {};       // icao -> { icao, name, brief, zones:[{type, cls, lower, upper, unit, freq, radiusNm, layer}] }
+    var shapes = [];       // { layer, base:{weight,fillOpacity}, icao }
+    var selected = null;
+    var allBounds = L.latLngBounds([]);
+    function home(anim) {
+      if (allBounds.isValid()) map.fitBounds(allBounds, { padding:[16, 16], animate:anim });
+      else map.setView(FIR_VIEW.center, FIR_VIEW.zoom, { animate:anim });
+    }
+
+    function j(n) { return fetch("../../assets/data/" + n).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); }
+    function tip(t) { return [t, { direction:"top", className:"ax-tip", opacity:1, sticky:true, offset:[0, -6] }]; }
+
+    function addShape(layer, group, base, icao, onClick) {
+      layer.setStyle(base);
+      layer.on("mouseover", function () { if (!isSel(icao)) layer.setStyle({ weight:base.weight + 1.4, fillOpacity:Math.min(base.fillOpacity + 0.14, 0.4) }); });
+      layer.on("mouseout", function () { if (!isSel(icao)) layer.setStyle(base); });
+      layer.on("click", function (e) { L.DomEvent.stopPropagation(e); onClick(); });
+      shapes.push({ layer:layer, base:base, icao:icao });
+      layer.addTo(group);
+    }
+    function isSel(icao) { return selected && icao && selected === icao; }
+    function paint() {
+      shapes.forEach(function (s) {
+        if (!s.icao) return;
+        if (selected === s.icao) { s.layer.setStyle({ weight:s.base.weight + 1.8, fillOpacity:Math.min(s.base.fillOpacity + 0.16, 0.38), dashArray:null }); if (s.layer.bringToFront) s.layer.bringToFront(); }
+        else s.layer.setStyle(s.base);
+      });
+    }
+    function aero(icao, name) {
+      return byIcao[icao] || (byIcao[icao] = { icao:icao, name:name || icao, zones:[], brief:null, center:null, bounds:L.latLngBounds([]) });
+    }
+
+    Promise.all([j("mnl_boundary.json"), j("mnl_sectors.json"), j("tmas.json"), j("airspace_zones.json")]).then(function (res) {
+      var fir = res[0], acc = res[1], tmas = res[2], az = res[3];
+      var nSec = 0, nTma = 0;
+
+      if (fir) L.geoJSON(fir, { interactive:false, style:{ color:COL.fir, weight:1.4, dashArray:"6 5", fill:false, opacity:.8 } }).addTo(groups.fir);
+
+      // ACC sectors: larger first so smaller sit on top
+      if (acc && acc.features) {
+        var area = function (f) { var b = L.geoJSON(f).getBounds(); return (b.getNorth() - b.getSouth()) * (b.getEast() - b.getWest()); };
+        acc.features.slice().sort(function (a, b) { return area(b) - area(a); }).forEach(function (ft_) {
+          var p = ft_.properties; nSec++;
+          L.geoJSON(ft_).eachLayer(function (ly) {
+            ly.bindTooltip.apply(ly, tip(esc(p.id) + " · " + esc(p.freq)));
+            addShape(ly, groups.sector, { color:COL.sector, weight:1, fillColor:COL.sector, fillOpacity:0.04 }, null, function () { showSector(p); });
+          });
+        });
+      }
+
+      if (tmas && tmas.features) {
+        tmas.features.forEach(function (ft_) {
+          var p = ft_.properties, a = aero(p.id); nTma++;
+          a.zones.push({ type:"tma", cls:"D", name:p.name, lower:p.lower || "1500 FT", upper:p.upper || "FL200", unit:p.unit || p.name, freq:p.freq });
+          L.geoJSON(ft_).eachLayer(function (ly) {
+            ly.bindTooltip.apply(ly, tip(esc(p.name) + " · TMA"));
+            addShape(ly, groups.tma, { color:COL.tma, weight:1.3, fillColor:COL.tma, fillOpacity:0.07 }, p.id, function () { select(p.id, false); });
+            a.tmaBounds = (a.tmaBounds || L.latLngBounds([])).extend(ly.getBounds());
+          });
+        });
+      }
+
+      var counts = { CTR:0, ATZ:0, AAZ:0, tma:nTma, sector:nSec };
+      if (az && az.zones) {
+        az.zones.forEach(function (z) {
+          var a = aero(z.icao, z.name); a.name = z.name; if (z.brief) a.brief = z.brief; counts[z.type]++;
+          var fo = z.type === "CTR" ? 0.08 : 0.13, base = { color:COL[z.type], weight:1.4, fillColor:COL[z.type], fillOpacity:fo }, sh;
+          if (z.geom === "polygon") sh = L.polygon(z.coords);
+          else { sh = L.circle(z.center, { radius:z.radiusNm * 1852 }); a.center = a.center || z.center; }
+          a.zones.push({ type:z.type, cls:z["class"], lower:z.lower, upper:z.upper, unit:z.unit, freq:z.freq, radiusNm:z.geom === "circle" ? z.radiusNm : null });
+          sh.bindTooltip.apply(sh, tip(esc(z.icao) + " " + z.type + " · " + esc(z.freq)));
+          addShape(sh, groups[z.type], base, z.icao, function () { select(z.icao, false); });
+          a.bounds.extend(z.geom === "polygon" ? L.latLngBounds(z.coords) : L.latLng(z.center).toBounds(z.radiusNm * 1852 * 2));
+        });
+      }
+
+      // ICAO labels (one per aerodrome) when zoomed in
+      Object.keys(byIcao).forEach(function (ic) {
+        var a = byIcao[ic], c = a.center || (a.bounds.isValid() ? a.bounds.getCenter() : null);
+        if (c) L.marker(c, { icon:L.divIcon({ className:"ax-lbl", html:ic, iconSize:null }), interactive:false, keyboard:false }).addTo(labels);
+      });
+      function syncLabels() { if (map.getZoom() >= 7) labels.addTo(map); else map.removeLayer(labels); }
+      map.on("zoomend", syncLabels); syncLabels();
+
+      // layer chips
+      var bar = document.getElementById("ax-layers");
+      bar.innerHTML = LAYERS.map(function (l) {
+        return '<button type="button" class="ax-chip" style="--c:' + COL[l.key] + '" data-k="' + l.key + '" aria-pressed="' + l.on + '"><i></i>' + l.label + ' <small>' + counts[l.key] + '</small></button>';
+      }).join("");
+      LAYERS.forEach(function (l) { if (l.on) groups[l.key].addTo(map); });
+      bar.addEventListener("click", function (e) {
+        var b = e.target.closest(".ax-chip"); if (!b) return;
+        var on = b.getAttribute("aria-pressed") !== "true", g = groups[b.dataset.k];
+        b.setAttribute("aria-pressed", on);
+        if (on) g.addTo(map); else map.removeLayer(g);
+        restack();
+      });
+      // keep small zones clickable above big ones
+      function restack() { ["sector", "tma", "CTR", "AAZ", "ATZ"].forEach(function (k) { if (map.hasLayer(groups[k])) groups[k].eachLayer(function (l) { if (l.bringToFront) l.bringToFront(); }); }); paint(); }
+      restack();
+
+      document.getElementById("ax-stats").innerHTML =
+        '<span><b>' + Object.keys(byIcao).length + '</b>aerodromes</span>' +
+        '<span><b>' + counts.CTR + '</b>control zones</span>' +
+        '<span><b>' + nTma + '</b>terminal areas</span>' +
+        '<span><b>' + nSec + '</b>ACC sectors</span>';
+
+      renderList("");
+      var q = document.getElementById("ax-q");
+      q.addEventListener("input", function () { renderList(q.value); });
+      q.addEventListener("keydown", function (e) {
+        if (e.key === "Enter") { var first = document.querySelector("#ax-list .ax-row"); if (first) select(first.dataset.ic, true); }
+        if (e.key === "Escape") { q.value = ""; renderList(""); }
+      });
+      document.getElementById("ax-list").addEventListener("click", function (e) {
+        var r = e.target.closest(".ax-row"); if (r) select(r.dataset.ic, true);
+      });
+      document.getElementById("ax-reset").addEventListener("click", function () { clearSel(); home(!REDUCED); });
+      map.on("click", function () { clearSel(); });
+      document.addEventListener("keydown", function (e) { if (e.key === "Escape" && selected && document.activeElement !== q) clearSel(); });
+
+      // frame the whole FIR on load and on "Whole FIR"
+      Object.keys(byIcao).forEach(function (k) { var x = byIcao[k]; if (x.bounds.isValid()) allBounds.extend(x.bounds); if (x.tmaBounds) allBounds.extend(x.tmaBounds); });
+      home(false);
+
+      var h = (location.hash || "").replace("#", "").toUpperCase();
+      if (byIcao[h]) select(h, true);
+      window.addEventListener("hashchange", function () {
+        var k = (location.hash || "").replace("#", "").toUpperCase();
+        if (byIcao[k] && k !== selected) select(k, true);
+      });
+    });
+
+    // ---------- list ----------
+    function tagsFor(a) {
+      var seen = {}, out = "";
+      ["tma", "CTR", "ATZ", "AAZ"].forEach(function (t) {
+        if (a.zones.some(function (z) { return z.type === t; }) && !seen[t]) { seen[t] = 1; out += '<span style="--c:' + COL[t] + '">' + (t === "tma" ? "TMA" : t) + '</span>'; }
+      });
+      return out;
+    }
+    function renderList(qs) {
+      qs = (qs || "").trim().toLowerCase();
+      var list = Object.keys(byIcao).sort().map(function (k) { return byIcao[k]; }).filter(function (a) {
+        if (!qs) return true;
+        if (a.icao.toLowerCase().indexOf(qs) === 0 || a.name.toLowerCase().indexOf(qs) >= 0) return true;
+        return a.zones.some(function (z) { return (z.freq || "").indexOf(qs) === 0 || (z.unit || "").toLowerCase().indexOf(qs) >= 0; });
+      });
+      document.getElementById("ax-count").textContent = list.length + (list.length === 1 ? " aerodrome" : " aerodromes");
+      document.getElementById("ax-list").innerHTML = list.length ? list.map(function (a) {
+        return '<li><button type="button" class="ax-row" data-ic="' + a.icao + '" aria-current="' + (selected === a.icao) + '">' +
+          '<span class="ic">' + a.icao + '</span><span class="nm">' + esc(a.name) + '</span><span class="ax-tags">' + tagsFor(a) + '</span></button></li>';
+      }).join("") : '<li class="ax-none">No aerodrome matches “' + esc(qs) + '”.</li>';
+    }
+
+    // ---------- detail ----------
+    var ORDER = { tma:0, CTR:1, AAZ:2, ATZ:3 };
+    function zoneItem(z) {
+      var lo = ft(z.lower), hi = ft(z.upper);
+      return '<li style="--c:' + COL[z.type] + '">' +
+        '<div class="ax-zt">' + (z.type === "tma" ? "TMA" : z.type) + ' <span style="font-weight:500;color:var(--ax-muted)">' + esc(z.type === "tma" && z.name ? z.name.replace(" Approach", " TMA") : TYPE_NAME[z.type]) + '</span>' + cls(z.cls) + '</div>' +
+        '<div class="ax-zm"><span><b>' + esc(z.lower) + ' – ' + esc(z.upper) + '</b></span>' +
+          (z.radiusNm ? '<span>' + z.radiusNm + ' NM radius</span>' : "") +
+          (z.freq ? '<span>' + esc(z.unit) + ' <b>' + esc(z.freq) + '</b></span>' : "") + '</div>' +
+        '<div class="ax-bar" aria-hidden="true"><span style="left:' + pos(lo) + '%;width:' + Math.max(pos(hi) - pos(lo), 1.5) + '%"></span></div></li>';
+    }
+    var CLOSE = '<button type="button" class="ax-x" id="ax-close" aria-label="Clear selection"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.4 5 12 10.6 17.6 5 19 6.4 13.4 12 19 17.6 17.6 19 12 13.4 6.4 19 5 17.6 10.6 12 5 6.4Z"/></svg></button>';
+    function setDetail(html) {
+      var d = document.getElementById("ax-detail"); d.innerHTML = html;
+      var c = document.getElementById("ax-close"); if (c) c.addEventListener("click", clearSel);
+    }
+    function select(icao, fly) {
+      var a = byIcao[icao]; if (!a) return;
+      selected = icao; paint();
+      document.querySelectorAll(".ax-row").forEach(function (r) { r.setAttribute("aria-current", r.dataset.ic === icao); });
+      var zs = a.zones.slice().sort(function (x, y) { return ORDER[x.type] - ORDER[y.type]; });
+      setDetail('<div class="ax-dh"><div><h2>' + a.icao + '</h2><p>' + esc(a.name) + '</p></div>' + CLOSE + '</div>' +
+        '<ul class="ax-stack">' + zs.map(zoneItem).join("") + '</ul>' +
+        '<div class="ax-scale" aria-hidden="true"><span>SFC</span><span>2000</span><span>5000</span><span>FL100</span><span>FL200</span></div>' +
+        (a.brief ? '<a class="ax-brief" href="' + a.brief + '">Open ' + a.icao + ' briefing →</a>' : ""));
+      if (history.replaceState) history.replaceState(null, "", "#" + icao);
+      if (fly) {
+        var b = L.latLngBounds([]);
+        if (a.bounds.isValid()) b.extend(a.bounds);
+        if (a.tmaBounds && a.tmaBounds.isValid() && map.hasLayer(groups.tma)) b.extend(a.tmaBounds);
+        if (b && b.isValid()) map.fitBounds(b, { padding:[40, 40], maxZoom:10, animate:!REDUCED });
+        var row = document.querySelector('.ax-row[data-ic="' + icao + '"]'); if (row) row.scrollIntoView({ block:"nearest" });
+      }
+    }
+    function showSector(p) {
+      selected = null; paint();
+      document.querySelectorAll(".ax-row").forEach(function (r) { r.setAttribute("aria-current", "false"); });
+      setDetail('<div class="ax-dh"><div><h2>' + esc(p.id) + '</h2><p>' + esc(p.name) + '</p></div>' + CLOSE + '</div>' +
+        '<ul class="ax-stack"><li style="--c:' + COL.sector + '"><div class="ax-zt">ACC sector <span style="font-weight:500;color:var(--ax-muted)">Manila Control</span>' + cls("A") + '</div>' +
+        '<div class="ax-zm"><span>Primary <b>' + esc(p.freq) + '</b></span><span>Upper control area</span></div></li></ul>');
+    }
+    function clearSel() {
+      selected = null; paint();
+      document.querySelectorAll(".ax-row").forEach(function (r) { r.setAttribute("aria-current", "false"); });
+      setDetail('<p class="ax-empty">Select an aerodrome from the list or click an area on the map to see its airspace stack.</p>');
+      if (history.replaceState) history.replaceState(null, "", location.pathname + location.search);
+    }
+
+    setTimeout(function () { map.invalidateSize(); }, 200);
+  }
+
+  if (window.document$ && typeof window.document$.subscribe === "function") window.document$.subscribe(run);
+  else if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run);
+  else run();
+})();
+</script>
+
+
+
+
+
+
+
+  
+    
+  
+  
+
+
+  <aside class="md-source-file">
+    
+      
+  <span class="md-source-file__fact">
+    <span class="md-icon" title="Last update">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"></path></svg>
+    </span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 11, 2026 02:55:18 UTC">December 11, 2026</span>
+  </span>
+
+    
+    
+    
+    
+  </aside>
+
+
+  
+
+
+  
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden="">
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"></path></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright © 2026 Philippines vACC. All rights reserved. This site is not affiliated with the CAAP, the actual Philippines ACC, or any governing aviation body. All content contained herein is approved only for use on the VATSIM network.
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+    <a href="https://facebook.com/philippinesvacc" target="_blank" rel="noopener" title="Facebook Page" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M512 256C512 114.6 397.4 0 256 0S0 114.6 0 256c0 120 82.7 220.8 194.2 248.5V334.2h-52.8V256h52.8v-33.7c0-87.1 39.4-127.5 125-127.5 16.2 0 44.2 3.2 55.7 6.4V172c-6-.6-16.5-1-29.6-1-42 0-58.2 15.9-58.2 57.2V256h83.6l-14.4 78.2H287v175.9C413.8 494.8 512 386.9 512 256"></path></svg>
+    </a>
+  
+    
+    
+    
+    
+    <a href="https://instagram.com/vatphil" target="_blank" rel="noopener" title="Instagram" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M224.3 141a115 115 0 1 0-.6 230 115 115 0 1 0 .6-230m-.6 40.4a74.6 74.6 0 1 1 .6 149.2 74.6 74.6 0 1 1-.6-149.2m93.4-45.1a26.8 26.8 0 1 1 53.6 0 26.8 26.8 0 1 1-53.6 0m129.7 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8M399 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1"></path></svg>
+    </a>
+  
+    
+    
+    
+    
+    <a href="https://vatphil.com" target="_blank" rel="noopener" title="Philippines vACC Main Website" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"></path></svg>
+    </a>
+  
+    
+    
+    
+    
+    <a href="https://community.vatsim.net/" target="_blank" rel="noopener" title="Join our Discord!" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.317 4.37a19.8 19.8 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.3 18.3 0 0 0-5.487 0 13 13 0 0 0-.617-1.25.08.08 0 0 0-.079-.037A19.7 19.7 0 0 0 3.677 4.37a.1.1 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.08.08 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.08.08 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13 13 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10 10 0 0 0 .372-.292.07.07 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.07.07 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.08.08 0 0 0 .084.028 19.8 19.8 0 0 0 6.002-3.03.08.08 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.06.06 0 0 0-.031-.03M8.02 15.33c-1.182 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418m7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418"></path></svg>
+    </a>
+  
+    
+    
+    
+    
+    <a href="mailto:staff@vatphil.com" target="_blank" rel="noopener" title="Contact Us" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m20 8-8 5-8-5V6l8 5 8-5m0-2H4c-1.11 0-2 .89-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2"></path></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tabs", "navigation.tabs.sticky", "navigation.tracking", "navigation.indexes", "navigation.sections", "navigation.top", "navigation.prune", "search.suggest", "search.highlight", "search.share", "content.footnote.tooltips", "content.tooltips", "content.tabs.link"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": {"provider": "mike"}}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+      
+        <script src="../../javascripts/embeds.js"></script>
+      
+        <script src="../../javascripts/charts.js"></script>
+      
+        <script src="../../javascripts/metar.js"></script>
+      
+    
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>
