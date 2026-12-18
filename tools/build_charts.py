@@ -13,10 +13,23 @@ Charts added, renamed or removed on vatphil.com show up on the next run; the
 changes are printed. If an airport can't be fetched or comes back empty (site
 down, layout changed) its previous list is kept rather than wiped.
 
+Two page layouts are understood:
+  - the new vatphil.com charts page, which embeds every airport's list as JSON
+    (<script id="d-charts"> and the airport names in <script id="d-aero">);
+    one request then gives all airports, including ones no briefing links;
+  - the old per-airport table (#charts-table), read one airport at a time.
+Old-table categories are mapped onto the new site's keys, so both give the same
+shape. Airports the old table can't give keep their previous list.
+
 Output: docs/assets/data/charts.json
-  { generated, airports:{ ICAO:[ [category, [[id, name], ...]], ... ] } }
+  { generated, source, names:{ ICAO:name },
+    airports:{ ICAO:[ [category, [[id, name], ...]], ... ] } }
+  category is one of airport, departure, arrival, approach, circuit, area.
 
 Re-run to refresh:  venv/bin/python tools/build_charts.py
+  --from-file PATH     read the new-layout charts page from a saved file (for
+                       example the new site's charts.php before it goes live)
+                       instead of vatphil.com.
 
   --check-live [URL]   don't write anything: compare vatphil.com with the lists
                        already published on learn.vatphil.com and report
@@ -32,6 +45,35 @@ ROOT = os.path.join(os.path.dirname(__file__), "..")
 OUT = os.path.join(ROOT, "docs", "assets", "data", "charts.json")
 PAGE = "https://vatphil.com/charts?icao={icao}"
 LIVE = "https://learn.vatphil.com/assets/data/charts.json"
+
+
+INDEX = "https://vatphil.com/charts"
+# old table heading -> new site category key
+OLD_CAT = {"Airport Chart": "airport", "Departure Chart": "departure", "Arrival Chart": "arrival",
+           "Approach Chart": "approach", "Traffic Circuit Chart": "circuit", "Area Chart": "area"}
+CAT_ORDER = ["airport", "departure", "arrival", "approach", "circuit", "area"]
+
+
+def embedded(page):
+    """The new layout's JSON lists -> (airports, names), or None for the old layout."""
+    m = re.search(r'<script[^>]*id="d-charts"[^>]*>(.*?)</script>', page, re.S)
+    if not m:
+        return None
+    charts = json.loads(m.group(1))
+    a = re.search(r'<script[^>]*id="d-aero"[^>]*>(.*?)</script>', page, re.S)
+    aero = json.loads(a.group(1)) if a else {}
+    airports = {}
+    for icao, items in charts.items():
+        by = {}
+        for c in items:
+            if c.get("id") is None:
+                continue                     # a chart hosted elsewhere (url only): no viewchart id
+            by.setdefault(c.get("cat") or "area", []).append([int(c["id"]), " ".join(str(c["name"]).split())])
+        cats = [[k, by[k]] for k in CAT_ORDER if k in by] + [[k, v] for k, v in by.items() if k not in CAT_ORDER]
+        if cats:
+            airports[icao.upper()] = cats
+    names = {k.upper(): v.get("name") for k, v in aero.items() if v.get("name")}
+    return airports, names
 
 
 def curl(url):
@@ -98,7 +140,7 @@ class ChartTable(HTMLParser):
 def parse(page):
     p = ChartTable()
     p.feed(page)
-    cats = [[c, p.cols[i] if i < len(p.cols) else []] for i, c in enumerate(p.cats)]
+    cats = [[OLD_CAT.get(c, c), p.cols[i] if i < len(p.cols) else []] for i, c in enumerate(p.cats)]
     return p.icao.upper(), [c for c in cats if c[1]]
 
 
@@ -125,11 +167,53 @@ def describe(old, new):
     return ", ".join(parts)
 
 
-def fetch_lists(prev):
-    """Read every wanted airport's chart list from vatphil.com. An airport that
-    fails or comes back empty keeps its `prev` list (or is skipped if it has
-    none). Returns (airports, kept, skipped)."""
-    airports, kept, skipped = {}, [], []
+def report(prev, airports):
+    for icao in sorted(airports):
+        cats = airports[icao]
+        change = describe(prev.get(icao, []), cats) if icao in prev else "new airport"
+        total = sum(len(items) for _, items in cats)
+        print("  %s: %d charts%s" % (icao, total, " (" + change + ")" if change else ""), file=sys.stderr)
+    for icao in sorted(set(prev) - set(airports)):
+        print("  %s: no longer listed — removed" % icao, file=sys.stderr)
+
+
+def merge(old, fresh):
+    """Old-table list `fresh` laid over the list already on file: charts it
+    still has keep their filed name and category (the new site's tidier ones),
+    charts it adds join under their mapped category, charts it lacks go."""
+    if not old:
+        return fresh
+    ids = {cid for _, items in fresh for cid, _ in items}
+    filed = {cid for _, items in old for cid, _ in items}
+    out = [[cat, [it for it in items if it[0] in ids]] for cat, items in old]
+    for cat, items in fresh:
+        extra = [it for it in items if it[0] not in filed]
+        if extra:
+            row = next((r for r in out if r[0] == cat), None)
+            if row is None:
+                out.append([cat, extra])
+            else:
+                row[1].extend(extra)
+    return [r for r in out if r[1]]
+
+
+def fetch_lists(prev, page=None):
+    """Chart lists from the new layout (one page, every airport) if vatphil.com
+    serves it, else airport by airport from the old table. Returns
+    (airports, names, kept, skipped); names is None for the old layout."""
+    if page is None:
+        try:
+            page = curl(INDEX)
+        except RuntimeError as e:
+            print("  index page: %s — trying airport by airport" % e, file=sys.stderr)
+            page = ""
+    new = embedded(page)
+    if new:
+        airports, names = new
+        report(prev, airports)
+        return airports, names, [], []
+    # old layout: airports no briefing links (only the new layout gives those) keep their list
+    airports, kept, skipped = {k: v for k, v in prev.items() if k not in wanted_icaos()}, [], []
     for icao in wanted_icaos():
         try:
             got, cats = parse(curl(PAGE.format(icao=icao)))
@@ -147,11 +231,12 @@ def fetch_lists(prev):
             print("  %s: %s — %s" % (icao, e, "kept previous list" if icao in prev else "skipped"),
                   file=sys.stderr)
             continue
+        cats = merge(prev.get(icao), cats)
         airports[icao] = cats
         change = describe(prev.get(icao, []), cats) if icao in prev else "new airport"
         total = sum(len(items) for _, items in cats)
         print("  %s: %d charts%s" % (icao, total, " (" + change + ")" if change else ""), file=sys.stderr)
-    return airports, kept, skipped
+    return airports, None, kept, skipped
 
 
 def check_live(url):
@@ -165,8 +250,8 @@ def check_live(url):
         live = None
     changed = False
     if live is not None:
-        airports, _, _ = fetch_lists(live)
-        changed = any(cats != live.get(icao) for icao, cats in airports.items())
+        airports, _, _, _ = fetch_lists(live)
+        changed = airports != live
         print("chart lists %s the published ones" % ("DIFFER from" if changed else "match"))
     out = os.environ.get("GITHUB_OUTPUT")
     if out:
@@ -180,16 +265,24 @@ def main():
         return check_live(nxt[0] if nxt and "://" in nxt[0] else LIVE)
     try:
         with open(OUT) as f:
-            prev = json.load(f).get("airports", {})
+            old = json.load(f)
     except (OSError, ValueError):
-        prev = {}
+        old = {}
+    prev = old.get("airports", {})
+    page = None
+    if "--from-file" in sys.argv:
+        with open(sys.argv[sys.argv.index("--from-file") + 1], encoding="utf-8") as f:
+            page = f.read()
+        if not embedded(page):
+            sys.exit("that file has no embedded chart lists (id=\"d-charts\") — nothing written")
 
-    airports, kept, skipped = fetch_lists(prev)
+    airports, names, kept, skipped = fetch_lists(prev, page)
     if not airports:
         sys.exit("no chart lists fetched — keeping the existing %s" % os.path.relpath(OUT))
     out = {
         "generated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "source": "https://vatphil.com/charts",
+        "source": INDEX,
+        "names": names if names is not None else old.get("names", {}),
         "airports": airports,
     }
     with open(OUT, "w") as f:
