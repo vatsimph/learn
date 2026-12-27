@@ -1,11 +1,11 @@
 {% extends "main.html" %}
 {% block tabs %}
 {{ super() }}
-<link rel="stylesheet" href="{{ 'assets/stylesheets/home.css' | url }}?v=10">
+<link rel="stylesheet" href="{{ 'assets/stylesheets/home.css' | url }}?v=11">
 
 <a id="next-event-strip" class="next-event-strip" href="#vatphil-events" hidden></a>
 
-<div class="home-wrapper">
+<div class="home-wrapper" role="region" aria-label="Home">
     <!-- Hero -->
     <section class="container">
         <div class="md-grid md-typeset">
@@ -55,6 +55,12 @@
                             <p>Need a refresh on the basics?</p>
                         </a>
                     </div>
+                    <div class="card">
+                        <a href="updates/">
+                            <h3>Updates</h3>
+                            <p>Find in-depth updates here!</p>
+                        </a>
+                    </div>
                 </div>
 
                 <h2>Latest Events</h2>
@@ -88,21 +94,39 @@
 </div>
 
 <div id="event-modal-overlay" onclick="closeEventModal()"></div>
-<div id="event-modal">
-    <button id="event-modal-close" onclick="closeEventModal()">&#x2715;</button>
+<div id="event-modal" role="dialog" aria-modal="true" aria-label="Event details" tabindex="-1">
+    <button type="button" id="event-modal-close" onclick="closeEventModal()" aria-label="Close">&#x2715;</button>
     <div id="event-modal-content"></div>
 </div>
 
 <script>
+    var eventOpener = null;   // gets the focus back when the event closes
     function closeEventModal() {
+        if (!document.getElementById('event-modal')?.classList.contains('open')) return;
         document.getElementById('event-modal').classList.remove('open');
         document.getElementById('event-modal-overlay').classList.remove('open');
         document.body.style.overflow = '';
+        if (eventOpener) eventOpener.focus();
+        eventOpener = null;
     }
 
     document.addEventListener('keydown', function (e) {
         if (e.key === 'Escape') closeEventModal();
+        const modal = document.getElementById('event-modal');
+        if (e.key !== 'Tab' || !modal || !modal.classList.contains('open')) return;
+        // Tab stays inside the open event
+        const stops = [...modal.querySelectorAll('button, a[href]')], first = stops[0], last = stops[stops.length - 1];
+        if (!modal.contains(document.activeElement) || (e.shiftKey && (document.activeElement === first || document.activeElement === modal))) { e.preventDefault(); (e.shiftKey ? last : first).focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
     });
+
+    // Something that isn't a button, but opens an event: reachable with Tab, opened with Enter or Space
+    function asButton(el, open) {
+        el.setAttribute('role', 'button');
+        el.tabIndex = 0;
+        el.onclick = (e) => { e.preventDefault(); open(); };
+        el.onkeydown = (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } };
+    }
 
     (async function () {
         const container = document.getElementById('vatphil-events');
@@ -181,6 +205,9 @@
             document.getElementById('event-modal').classList.add('open');
             document.getElementById('event-modal-overlay').classList.add('open');
             document.body.style.overflow = 'hidden';
+            eventOpener = document.activeElement;
+            document.getElementById('event-modal').setAttribute('aria-label', ev.name);
+            document.getElementById('event-modal-close').focus();
         }
 
         try {
@@ -234,10 +261,7 @@
                 strip.hidden = false;
                 strip.removeAttribute('href');
                 strip.style.cursor = 'pointer';
-                strip.onclick = (e) => {
-                    e.preventDefault();
-                    openModal(featured);
-                };
+                asButton(strip, () => openModal(featured));
             }
 
             const grid = document.createElement('div');
@@ -247,7 +271,8 @@
                 const airports = (Array.isArray(ev.airports) ? ev.airports : []).map(a => a.icao).join(', ');
                 const card = document.createElement('div');
                 card.className = 'event-card';
-                card.onclick = () => openModal(ev);
+                asButton(card, () => openModal(ev));
+                card.setAttribute('aria-label', `${ev.name}, ${formatDate(ev.start_time)}, ${formatTime(ev.start_time, ev.end_time)}`);
 
                 card.innerHTML = `
         ${ev.banner ? `<div class="event-card-banner"><img src="${ev.banner}" alt="${ev.name}" loading="lazy"></div>` : ''}

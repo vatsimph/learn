@@ -79,7 +79,7 @@ The airport caters to passenger and cargo flights, as well as general aviation.
     <tr>
       <td style="text-align:center"><strong>RPMY_APP</strong></td>
       <td style="text-align:center">Laguindingan Approach</td>
-      <td style="text-align:center">125.500</td>
+      <td style="text-align:center">122.300</td>
       <td style="text-align:center">TMA 1500 ft - FL200</td>
     </tr>
   </tbody>

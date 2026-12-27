@@ -147,8 +147,8 @@ Current Philippine (RPHI) NOTAMs from the CAAP AIS. Use the filters or click an 
     <button data-s="expired">Expired</button>
     <button data-s="all">All</button>
   </div>
-  <select id="nt-ap"><option value="">All aerodromes</option></select>
-  <select id="nt-cat"><option value="">All categories</option></select>
+  <select id="nt-ap" aria-label="Aerodrome"><option value="">All aerodromes</option></select>
+  <select id="nt-cat" aria-label="Category"><option value="">All categories</option></select>
   <label id="nt-now-l" title="Only NOTAMs in force right now, including their daily D) schedule"><input type="checkbox" id="nt-now"> In effect now</label>
   <span id="nt-alt-f" title="Show NOTAMs whose vertical extent overlaps this flight-level range">FL <input id="nt-flmin" type="number" min="0" max="999" placeholder="min"> – <input id="nt-flmax" type="number" min="0" max="999" placeholder="max"></span>
   <label id="nt-areas-l"><input type="checkbox" id="nt-areas" checked> Areas</label>

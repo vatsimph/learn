@@ -96,7 +96,6 @@
     background-color: var(--md-primary-fg-color);
     color: var(--md-primary-bg-color) !important;
     border: none !important;
-    outline: none !important;
     border-radius: 6px;
     padding: 0.6rem 1.2rem;
     font-weight: 600;
@@ -112,7 +111,6 @@
     color: #ffffff !important;
     box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35) !important;
     transform: translateY(-2px);
-    outline: none !important;
     border: none !important;
 }
 /* ── Banner strip ─────────────────────────────────────────── */
@@ -186,7 +184,7 @@
 
 .feature .card a {
     display: block;
-    background: rgba(255, 255, 255, 0.1);
+    background: rgba(0, 0, 0, 0.16);
     color: var(--md-primary-bg-color);
     transition: background-color 0.2s ease;
     padding: 0.5rem 1rem;
@@ -194,7 +192,7 @@
 }
 
 .feature .card a:hover {
-    background-color: rgba(255, 255, 255, 0.2);
+    background-color: rgba(0, 0, 0, 0.3);
     color: var(--md-primary-bg-color);
 }
 
@@ -228,8 +226,8 @@
     position: relative;
     background: linear-gradient(
         145deg,
-        rgba(255, 255, 255, 0.12),
-        rgba(255, 255, 255, 0.05)
+        rgba(0, 0, 0, 0.1),
+        rgba(0, 0, 0, 0.2)
     );
     border: 1px solid rgba(255, 255, 255, 0.15);
     border-radius: 14px;
@@ -271,7 +269,7 @@
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.1em;
-    color: rgba(255, 255, 255, 0.6);
+    color: rgba(255, 255, 255, 0.92);
 }
 
 /* ── Online ATC strip ────────────────────────────────────── */
@@ -291,8 +289,8 @@
     flex: 0 0 200px;
     background: linear-gradient(
         145deg,
-        rgba(255, 255, 255, 0.12),
-        rgba(255, 255, 255, 0.05)
+        rgba(0, 0, 0, 0.1),
+        rgba(0, 0, 0, 0.2)
     );
     border: 1px solid rgba(255, 255, 255, 0.15);
     border-radius: 14px;
@@ -332,13 +330,13 @@
 
 .atc-name {
     font-size: 0.8rem;
-    color: rgba(255, 255, 255, 0.7);
+    color: rgba(255, 255, 255, 0.92);
 }
 
 .atc-time {
     margin-top: 0.2rem;
     font-size: 0.72rem;
-    color: rgba(255, 255, 255, 0.45);
+    color: rgba(255, 255, 255, 0.92);
 }
 
 /* ── Events ──────────────────────────────────────────────── */
@@ -351,7 +349,7 @@
 .events-empty,
 .no-events {
     margin: 0;
-    color: rgba(255, 255, 255, 0.6);
+    color: rgba(255, 255, 255, 0.92);
     font-style: italic;
 }
 
@@ -413,7 +411,7 @@
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.08em;
-    color: rgba(255, 255, 255, 0.55);
+    color: rgba(255, 255, 255, 0.92);
 }
 
 .event-name {
@@ -426,7 +424,7 @@
 
 .event-meta {
     font-size: 0.82rem;
-    color: rgba(255, 255, 255, 0.6);
+    color: rgba(255, 255, 255, 0.92);
     display: flex;
     flex-direction: column;
     gap: 0.25rem;
@@ -436,7 +434,7 @@
 
 .event-airports {
     font-size: 0.75rem;
-    color: rgba(255, 255, 255, 0.4);
+    color: rgba(255, 255, 255, 0.92);
 }
 
 .event-read-more {

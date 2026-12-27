@@ -1,4 +1,4 @@
-# AIRAC 2613 December 24, 2026 RPUY - Cauayan Principal Airport
+# RPUY - Cauayan Principal Airport
 
 <div class="metar-widget" data-icao="RPUY">
 <style>
@@ -69,12 +69,6 @@ The airport caters to passenger flights and general aviation.
       <td style="text-align:center">Cauayan Tower</td>
       <td style="text-align:center">122.700</td>
       <td style="text-align:center">ATZ SFC - 2000 ft</td>
-    </tr>
-    <tr>
-      <td style="text-align:center"><strong>RPUY_R_TWR</strong></td>
-      <td style="text-align:center">Cauayan Radio</td>
-      <td style="text-align:center">122.700</td>
-      <td style="text-align:center">Radio service on the tower frequency</td>
     </tr>
     <tr>
       <td style="text-align:center"><strong>RPUY_APP</strong></td>
@@ -228,5 +222,4 @@ VFR arrival and departure routes, the VFR area chart and the visual reporting po
 *[IMTA]: Military Training Area
 *[VFR]: Visual Flight Rules
 *[RPUY_TWR]: Cauayan Tower
-*[RPUY_R_TWR]: Cauayan Radio
 *[RPUY_APP]: Cauayan Approach

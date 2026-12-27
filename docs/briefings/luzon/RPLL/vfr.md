@@ -57,21 +57,20 @@ Within 15 NM of the **Manila DVOR/DME (MIA)** the airspace is split into the ATZ
   <thead>
     <tr>
       <th style="text-align:center">Reporting Point</th>
-      <th style="text-align:center"></th>
     </tr>
   </thead>
   <tbody>
-    <tr><td style="text-align:center"><span class="rv-tri" aria-hidden="true"></span><strong>MALABON</strong></td><td style="text-align:center"></td></tr>
-    <tr><td style="text-align:center"><span class="rv-tri" aria-hidden="true"></span><strong>MERALCO CHIMNEYS</strong></td><td style="text-align:center"></td></tr>
-    <tr><td style="text-align:center"><span class="rv-tri" aria-hidden="true"></span><strong>MUNTINLUPA</strong></td><td style="text-align:center"></td></tr>
-    <tr><td style="text-align:center"><span class="rv-tri" aria-hidden="true"></span><strong>NAIC RIVER MOUTH</strong></td><td style="text-align:center"></td></tr>
-    <tr><td style="text-align:center"><span class="rv-tri" aria-hidden="true"></span><strong>NORTH HARBOR</strong></td><td style="text-align:center"></td></tr>
-    <tr><td style="text-align:center"><span class="rv-tri" aria-hidden="true"></span><strong>PHILIPPINE NAVY</strong></td><td style="text-align:center"></td></tr>
-    <tr><td style="text-align:center"><span class="rv-tri" aria-hidden="true"></span><strong>PICO DE LORO</strong></td><td style="text-align:center"></td></tr>
-    <tr><td style="text-align:center"><span class="rv-tri" aria-hidden="true"></span><strong>SOUTH HARBOR</strong></td><td style="text-align:center"></td></tr>
-    <tr><td style="text-align:center"><span class="rv-tri" aria-hidden="true"></span><strong>SOUTH MALL</strong></td><td style="text-align:center"></td></tr>
-    <tr><td style="text-align:center"><span class="rv-tri" aria-hidden="true"></span><strong>TAIL OF CORREGIDOR</strong></td><td style="text-align:center"></td></tr>
-    <tr><td style="text-align:center"><span class="rv-tri" aria-hidden="true"></span><strong>TRECE MARTIRES</strong></td><td style="text-align:center"></td></tr>
+    <tr><td style="text-align:center"><span class="rv-tri" aria-hidden="true"></span><strong>MALABON</strong></td></tr>
+    <tr><td style="text-align:center"><span class="rv-tri" aria-hidden="true"></span><strong>MERALCO CHIMNEYS</strong></td></tr>
+    <tr><td style="text-align:center"><span class="rv-tri" aria-hidden="true"></span><strong>MUNTINLUPA</strong></td></tr>
+    <tr><td style="text-align:center"><span class="rv-tri" aria-hidden="true"></span><strong>NAIC RIVER MOUTH</strong></td></tr>
+    <tr><td style="text-align:center"><span class="rv-tri" aria-hidden="true"></span><strong>NORTH HARBOR</strong></td></tr>
+    <tr><td style="text-align:center"><span class="rv-tri" aria-hidden="true"></span><strong>PHILIPPINE NAVY</strong></td></tr>
+    <tr><td style="text-align:center"><span class="rv-tri" aria-hidden="true"></span><strong>PICO DE LORO</strong></td></tr>
+    <tr><td style="text-align:center"><span class="rv-tri" aria-hidden="true"></span><strong>SOUTH HARBOR</strong></td></tr>
+    <tr><td style="text-align:center"><span class="rv-tri" aria-hidden="true"></span><strong>SOUTH MALL</strong></td></tr>
+    <tr><td style="text-align:center"><span class="rv-tri" aria-hidden="true"></span><strong>TAIL OF CORREGIDOR</strong></td></tr>
+    <tr><td style="text-align:center"><span class="rv-tri" aria-hidden="true"></span><strong>TRECE MARTIRES</strong></td></tr>
   </tbody>
 </table>
 
@@ -347,11 +346,11 @@ Within 15 NM of the **Manila DVOR/DME (MIA)** the airspace is split into the ATZ
 
 <span style="color:green">Runway 06: Join downwind RWY 06</span>
 
-<span style="color:red">Obtain clearance from Manila Control Tower before crossing final approach of RWY 06.</span>
+<span style="color:#c62828">Obtain clearance from Manila Control Tower before crossing final approach of RWY 06.</span>
 
 Climb to 1500 FT after crossing final approach of RWY 06.
 
-<span style="color:orange">Execute a left turn <span style="color:purple">abeam threshold of RWY 13</span> to fly West of SOUTH HARBOR. (refer to chart above)</span>
+<span style="color:#b45309">Execute a left turn <span style="color:purple">abeam threshold of RWY 13</span> to fly West of SOUTH HARBOR. (refer to chart above)</span>
 
 Report abeam MALABON (refer to chart above) then proceed to destination.
 </div>
@@ -364,7 +363,7 @@ Report abeam MALABON (refer to chart above) then proceed to destination.
 ![VFR Northbound_31](../../../assets/img/RPLL_VFR/departures/Northbound%2031.png)
 </div>
 <div markdown>
-<span style="color:orange">Make a left turn after take-off to fly West of SOUTH HARBOR (refer to chart above), continue climb to 1500 FT.</span>
+<span style="color:#b45309">Make a left turn after take-off to fly West of SOUTH HARBOR (refer to chart above), continue climb to 1500 FT.</span>
 
 Report abeam MALABON (refer to chart above) then proceed to destination.
 </div>
@@ -377,11 +376,11 @@ Report abeam MALABON (refer to chart above) then proceed to destination.
 ![alt text](../../../assets/img/RPLL_VFR/departures/Northbound%2024.png)
 </div>
 <div markdown>
-<span style="color:red">Climb straight ahead. Make a right turn at the end of the runway.</span>
+<span style="color:#c62828">Climb straight ahead. Make a right turn at the end of the runway.</span>
 
 Climb to 1500 FT
 
-<span style="color:orange">Execute a left turn <span style="color:purple">abeam threshold of RWY 13</span> to fly West of SOUTH HARBOR. (refer to chart above)</span>
+<span style="color:#b45309">Execute a left turn <span style="color:purple">abeam threshold of RWY 13</span> to fly West of SOUTH HARBOR. (refer to chart above)</span>
 
 Report abeam MALABON (refer to chart above) then proceed to destination.
 </div>
@@ -400,11 +399,11 @@ Report abeam MALABON (refer to chart above) then proceed to destination.
 
 <span style="color:green">Runway 06: Join downwind RWY 06</span>
 
-<span style="color:red">Obtain clearance from RPLL_TWR before crossing final approach of RWY 06.</span>
+<span style="color:#c62828">Obtain clearance from RPLL_TWR before crossing final approach of RWY 06.</span>
 
 Climb to 1500 FT after crossing final approach of RWY 06.
 
-<span style="color:orange">Execute a left turn <span style="color:purple">abeam threshold of RWY 13</span> to fly abeam of NORTH HARBOR. (refer to chart above)</span>
+<span style="color:#b45309">Execute a left turn <span style="color:purple">abeam threshold of RWY 13</span> to fly abeam of NORTH HARBOR. (refer to chart above)</span>
 
 Follow next instructions of ATC
 </div>
@@ -417,7 +416,7 @@ Follow next instructions of ATC
 ![VFR Northbound_31](../../../assets/img/RPLL_VFR/departures/Northbound%2031.png)
 </div>
 <div markdown>
-<span style="color:orange">Make a left turn after take-off to fly West of SOUTH HARBOR (refer to chart above), continue climb to 1500 FT.</span>
+<span style="color:#b45309">Make a left turn after take-off to fly West of SOUTH HARBOR (refer to chart above), continue climb to 1500 FT.</span>
 
 Follow next instructions of ATC
 </div>
@@ -430,11 +429,11 @@ Follow next instructions of ATC
 ![VFR Norhtbound_24](../../../assets/img/RPLL_VFR/departures/Northbound%2024.png)
 </div>
 <div markdown>
-<span style="color:red">Climb straight ahead. Make a right turn at the end of the runway.</span>
+<span style="color:#c62828">Climb straight ahead. Make a right turn at the end of the runway.</span>
 
 Climb to 1500 FT
 
-<span style="color:orange">Execute a left turn <span style="color:purple">abeam threshold of RWY 13</span> to fly abeam NORTH HARBOR. (refer to chart above)</span>
+<span style="color:#b45309">Execute a left turn <span style="color:purple">abeam threshold of RWY 13</span> to fly abeam NORTH HARBOR. (refer to chart above)</span>
 
 Follow next instructions of ATC
 </div>
@@ -451,7 +450,7 @@ Follow next instructions of ATC
 <div markdown>
 <span style="color:blue">Runway 13: Make a straight-out departure climbing to 1500 FT towards the East side of the MERALCO CHIMNEYS.</span>
 
-<span style="color:orange">Runway 06: Climb straight ahead to 1500 FT and execute a right turn towards the East side of the MERALCO CHIMNEYS</span>
+<span style="color:#b45309">Runway 06: Climb straight ahead to 1500 FT and execute a right turn towards the East side of the MERALCO CHIMNEYS</span>
 
 <span style="color:green">Runway 24: Climb straight ahead to 1500 FT and execute a left turn towards the East side of the MERALCO CHIMNEY</span>
 
@@ -467,7 +466,7 @@ Follow next instructions of ATC
 <div markdown>
 <span style="color:blue">Climb straight ahead and execute a left climbing turn</span>
 
-<span style="color:red">Obtain clearance from RPLL_TWR before crossing over the threshold/final approach path of RWY 06.</span>
+<span style="color:#c62828">Obtain clearance from RPLL_TWR before crossing over the threshold/final approach path of RWY 06.</span>
 
 <span style="color:green">Fly straight ahead climbing to 1500 FT towards the East Side of the MERALCO CHIMNEYS</span>
 </div>

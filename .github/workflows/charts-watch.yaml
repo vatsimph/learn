@@ -1,8 +1,9 @@
 name: charts watch
-# Keeps the briefing chart pickers in step with vatphil.com.
+# Keeps the fallback chart lists in step with vatphil.com (browsers read the
+# portal live; assets/data/charts.json is for when it does not answer).
 #
 # Every 5 minutes (the shortest GitHub allows — expect 5 to 15 in practice, as
-# scheduled runs are often late) this reads the chart lists on vatphil.com and
+# scheduled runs are often late) this reads the chart lists on the portal and
 # compares them with the ones published on learn.vatphil.com. Only when a chart
 # was added, renamed or removed does it start the normal build workflow; an
 # unchanged list costs a few seconds and no deploy.

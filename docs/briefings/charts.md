@@ -1,4 +1,16 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # Aeronautical Charts
+
+## Find charts
+
+<div class="chart-browser"></div>
+
+## About these charts
 
 The Philippines vACC proudly provides a free and wide-range collection of aeronautical and airport charts for use when flying in or out of the Philippine Airspace without having to login on a different provider/client. 
 
@@ -58,7 +70,3 @@ It was made possible with the subsistense from the **Aeronautical Information Pu
 - **Instrument Approach Chart – ICAO.** This chart provides flight crews with information which will enable them to perform an approved instrument approach procedure to the runway of intended landing including the missed approach procedure and where applicable, associated holding patterns.
 
 - **Traffic Circuit Chart.** This chart depicts the legs that define the circuit and the turn direction for joining and leaving the traffic circuit of an aerodrome.
-
-## Find charts
-
-<div class="chart-browser"></div>

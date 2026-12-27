@@ -117,5 +117,4 @@
 | Callsign | Position | Frequency |
 | --- | --- | --- |
 | **RPUY_TWR** | Cauayan Tower | 122.700 MHz |
-| **RPUY_R_TWR** | Cauayan Radio | 122.700 MHz |
 | **RPUY_APP** | Cauayan Approach | 125.225 MHz |

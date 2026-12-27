@@ -222,7 +222,7 @@ APP will then issue your arrival clearance including the type of approach to exp
 
 ## Visual Approach Chart
 
-<iframe src="../../../assets/pdfs/RPVP%20VPT.pdf" width="100%" height="600px" style="border:none;"></iframe>
+<iframe title="Visual Approach Chart (PDF)" src="../../../assets/pdfs/RPVP%20VPT.pdf" width="100%" height="600px" style="border:none;"></iframe>
 
 ## Traffic Circuit
 

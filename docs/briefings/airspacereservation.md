@@ -10,7 +10,7 @@ Training area reservations within RPHI are managed through [**V-LARA**](https://
 
 Below is a chart of all currently published Flight Training Areas within RPHI.
 
-<iframe src="../../assets/pdfs/trainingareas.pdf" width="100%" height="700px"></iframe>
+<iframe title="Making a Reservation (PDF)" src="../../assets/pdfs/trainingareas.pdf" width="100%" height="700px"></iframe>
 
 
 # V-Lara

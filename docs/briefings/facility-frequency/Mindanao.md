@@ -55,7 +55,7 @@
 | --- | --- | --- |
 | **RPMY_ATIS** | Laguindingan ATIS | 127.600 MHz |
 | **RPMY_TWR** | Laguindingan Tower | 122.600 MHz |
-| **RPMY_APP** | Laguindingan Approach | 125.500 MHz |
+| **RPMY_APP** | Laguindingan Approach | 122.300 MHz |
 
 ## RPMZ - Zamboanga Principal Airport
 | Callsign | Position | Frequency |

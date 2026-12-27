@@ -87,7 +87,7 @@ Press **Generate** for a random flight that either starts or ends within the RPH
 
 <div id="rg-controls">
   <button id="rg-generate" type="button">✈ Generate Flight</button>
-  <select id="rg-filter"><option value="">Any departure</option></select>
+  <select id="rg-filter" aria-label="Departure airport"><option value="">Any departure</option></select>
   <span id="rg-count"></span>
 </div>
 

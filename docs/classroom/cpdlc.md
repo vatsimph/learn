@@ -81,8 +81,8 @@ If a CPDLC dialogue is interrupted, the controller shall **recommence the entire
 
 | Speaker                     | Message                                                                |
 | --------------------------- | ---------------------------------------------------------------------- |
-| Controller / Radio Operator | *CPDLC FAILURE. DISCONNECT CPDLC THEN LOG ON TO [facility designator]* |
-| Flight Crew                 | *ROGER*                                                                |
+| **Manila Control**          | *CPDLC FAILURE. DISCONNECT CPDLC THEN LOG ON TO [facility designator]* |
+| **Aircraft**                | *ROGER*                                                                |
 
 ### Unplanned Data Link Shutdown
 
@@ -90,8 +90,8 @@ If a CPDLC dialogue is interrupted, the controller shall **recommence the entire
 
 | Speaker                     | Message                                                           |
 | --------------------------- | ----------------------------------------------------------------- |
-| Controller / Radio Operator | *ALL STATIONS CPDLC FAILURE. DISCONNECT CPDLC. CONTINUE ON VOICE* |
-| Flight Crew                 | *ROGER*                                                           |
+| **Manila Control**          | *ALL STATIONS CPDLC FAILURE. DISCONNECT CPDLC. CONTINUE ON VOICE* |
+| **Aircraft**                | *ROGER*                                                           |
 
 ### Planned Data Link Shutdown
 
@@ -99,8 +99,8 @@ If a CPDLC dialogue is interrupted, the controller shall **recommence the entire
 
 | Speaker                     | Message                                                         |
 | --------------------------- | --------------------------------------------------------------- |
-| Controller / Radio Operator | *CPDLC WILL BE SHUT DOWN. DISCONNECT CPDLC. CONTINUE ON VOICE.* |
-| Flight Crew                 | *ROGER*                                                         |
+| **Manila Control**          | *CPDLC WILL BE SHUT DOWN. DISCONNECT CPDLC. CONTINUE ON VOICE.* |
+| **Aircraft**                | *ROGER*                                                         |
 
 > The controller may also provide the voice frequency operationally.
 
@@ -108,5 +108,81 @@ If a CPDLC dialogue is interrupted, the controller shall **recommence the entire
 
 | Speaker                     | Message                                                    |
 | --------------------------- | ---------------------------------------------------------- |
-| Controller / Radio Operator | *[ALL STATIONS] RESUME NORMAL CPDLC and ADS-C OPERATIONS.* |
-| Flight Crew                 | *LOG ON [facility designation]*                            |
+| **Manila Control**          | *[ALL STATIONS] RESUME NORMAL CPDLC and ADS-C OPERATIONS.* |
+| **Aircraft**                | *LOG ON [facility designation]*                            |
+
+## Phraseology
+
+As **Manila Control**, you may issue IFR en-route clearances, level changes and speed instructions.
+
+### IFR Clearances and Level Assignments
+
+- Always include the **flight level** in clearances.
+- Apply the **FLAS** when assigning initial levels to departing or overflying traffic.
+- Confirm **RVSM status** when necessary before assigning **FL290 – FL410**.
+
+| Instruction              | Phraseology                                                                 |
+| ------------------------ | --------------------------------------------------------------------------- |
+| Climb                    | *CLIMB FLIGHT LEVEL [XXX]*                                                  |
+| Descend                  | *DESCEND FLIGHT LEVEL [XXX]*                                                |
+| Maintain                 | *MAINTAIN FLIGHT LEVEL [XXX]*                                               |
+| Climb with restriction   | *CLIMB TO FLIGHT LEVEL [XXX], CROSS [FIX] AT OR ABOVE FLIGHT LEVEL [YYY]*   |
+| Descend with restriction | *DESCEND TO FLIGHT LEVEL [XXX], CROSS [FIX] AT OR BELOW FLIGHT LEVEL [YYY]* |
+| Speed control            | *[REDUCE / INCREASE] SPEED TO [XXX] KNOTS*                                  |
+| Mach number              | *MAINTAIN MACH [X DECIMAL XX]*                                              |
+| Resume normal speed      | *RESUME NORMAL SPEED*                                                       |
+
+### Direct Routing and Heading Instructions
+
+| Instruction             | Phraseology                                   |
+| ----------------------- | --------------------------------------------- |
+| Proceed direct          | *DIRECT [FIX]*                                |
+| Fly heading             | *FLY HEADING [XXX]*                           |
+| Turn left/right heading | *TURN [LEFT / RIGHT], FLY HEADING [XXX]*      |
+| Resume route            | *RESUME OWN NAVIGATION, PROCEED DIRECT [FIX]* |
+
+### Handoffs and Frequency Changes
+
+Use these when transferring an aircraft to the next controlling unit, whether an adjacent sector or an adjacent FIR.
+
+| Instruction                | Phraseology                                |
+| -------------------------- | ------------------------------------------ |
+| Handoff to next sector/FIR | *CONTACT [UNIT CALLSIGN] [FREQUENCY]*      |
+| No ATC beyond Manila FIR   | *NO FURTHER ATC, MONITOR ADVISORY 122.800* |
+| Position report reminder   | *REPORT REACHING [FIX]*                    |
+| Report leaving level       | *REPORT LEAVING FLIGHT LEVEL [XXX]*        |
+| Report reaching level      | *REPORT REACHING FLIGHT LEVEL [XXX]*       |
+
+### Non-RVSM Aircraft
+
+| Instruction                | Phraseology                                                                                         |
+| -------------------------- | --------------------------------------------------------------------------------------------------- |
+| Confirm RVSM status        | *CONFIRM RVSM APPROVED*                                                                             |
+| Controller approves        | *CLIMB TO FLIGHT LEVEL [XXX NON RVSM]*                                                              |
+| Pilot reads back           | *CLIMB TO FLIGHT LEVEL [XXX], NEGATIVE RVSM*                                                        |
+| Unable clearance into RVSM | *UNABLE CLEARANCE INTO RVSM AIRSPACE, MAINTAIN [or DESCEND / CLIMB TO] FLIGHT LEVEL [XXX NON RVSM]* |
+
+See [Reduced Vertical Separation Minima](rvsm.md) for the separation standards.
+
+### CPDLC / ADS-C Position Reports
+
+For failures, shutdowns and resuming operations, see [Data Link Service Failure](#data-link-service-failure).
+
+| Instruction             | Phraseology                                       |
+| ----------------------- | ------------------------------------------------- |
+| Distance report (to)    | *REPORT DISTANCE TO [POSITION]*                   |
+| Distance report (from)  | *REPORT DISTANCE FROM [POSITION]*                 |
+| Position report failure | *NEGATIVE RADAR CONTACT. MAINTAIN OWN SEPARATION* |
+
+### In-Flight Contingency and Weather Deviation
+
+| Instruction                | Phraseology                                                                       |
+| -------------------------- | --------------------------------------------------------------------------------- |
+| Deviation approved         | *DEVIATION [L / R] OF ROUTE APPROVED*                                             |
+| Offset approved            | *LATERAL OFFSET [1 OR 2] NM RIGHT OF CENTERLINE APPROVED*                         |
+| Unable deviation (traffic) | *UNABLE DEVIATION, TRAFFIC IS [position, altitude, direction], ADVISE INTENTIONS* |
+| Return to centerline       | *RETURN TO CENTERLINE WHEN ABLE*                                                  |
+
+*[FLAS]: Flight Level Allocation Scheme
+*[RVSM]: Reduced Vertical Separation Minima
+*[AFN]: ATS Facilities Notification

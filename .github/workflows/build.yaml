@@ -64,9 +64,9 @@ jobs:
           else:
               print("::warning::NOTAM refresh failed and no newer cached snapshot; deploying the committed one from %s" % (r or "unknown"))
           EOF
-      # Chart lists for the briefing chart pickers, read from vatphil.com/charts
-      # so added / renamed / removed charts appear on the next run. On failure
-      # the committed lists are deployed unchanged.
+      # Fallback chart lists for the chart pickers, read from the portal. Browsers
+      # read the portal live; this copy is for when it doesn't answer them. On
+      # failure the committed lists are deployed unchanged.
       - name: Refresh chart lists
         run: python tools/build_charts.py
         continue-on-error: true

@@ -1,7 +1,7 @@
 # Plugins
 
 <style>
-  .grid.cards p strong { color: #000000; }
+  .grid.cards p strong { color: var(--md-default-fg-color); }
 </style>
 
 <div class="grid cards" style="text-align: center" markdown>

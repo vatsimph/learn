@@ -16,7 +16,7 @@
 !!! info
     All altitudes indicated are on MSL setting.
 
-# VFR Departure
+## VFR Departure
 
 ### Northbound Aircraft
 
@@ -124,7 +124,7 @@ Proceed to destination.
 </div>
 </div>
 
-# VFR Arrival
+## VFR Arrival
 
 === "From the North"
 
@@ -156,7 +156,7 @@ Proceed to destination.
     2. Report over Magalang.
     3. Report over Feliciano then join downwind at traffic altitude or proceed as instructed by ATC.
 
-# Transiting VFR Traffic
+## Transiting VFR Traffic
 
 === "North Bound"
 
@@ -168,7 +168,7 @@ Proceed to destination.
     1. Contact 119.2 MHZ before entering Clark TMA.
     2. Proceed to Paniqui, Tarlac at 2500 FT then proceed to Zaragosa, to be at Zaragosa at 1500 FT then proceed to Candaba.
 
-# OMNI Operations
+## OMNI Operations
 
 !!! warning
     A maximum of four (4) VFR traffic are allowed on the OMNI traffic pattern.
@@ -240,7 +240,7 @@ Proceed to destination.
     2. Report over Magalang at 1200 FT.
     3. Report over Feliciano for downwind at traffic altitude or as instructed by ATC.
 
-# Helicopter Operations
+## Helicopter Operations
 
 ### VFR Helicopter Inbound Routes
 

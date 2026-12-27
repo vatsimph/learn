@@ -195,8 +195,8 @@ Otherwise known as Non-radar, are defined as when the controllers are unable to 
     </tr>
     <tr>
       <td style="text-align:center">RPMY</td>
-      <td style="text-align:center">Laguindigan Approach</td>
-      <td style="text-align:center">125.500</td>
+      <td style="text-align:center">Laguindingan Approach</td>
+      <td style="text-align:center">122.300</td>
     </tr>
     <tr>
       <td style="text-align:center">RPMR</td>

@@ -1,0 +1,6 @@
+---
+hide:
+  - navigation
+---
+
+# Latest Updates

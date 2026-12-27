@@ -735,7 +735,7 @@ Manila currently only has 2 runways that intersect each other.
 }
 .rwy-schedule .rs-subtitle {
   font-size: 0.65rem;
-  color: var(--md-default-fg-color--lighter);
+  color: var(--md-default-fg-color--light);
   margin-top: 2px;
   letter-spacing: 0.04em;
 }
@@ -749,7 +749,7 @@ Manila currently only has 2 runways that intersect each other.
 }
 .rwy-schedule .rs-clock-label {
   font-size: 0.6rem;
-  color: var(--md-default-fg-color--lighter);
+  color: var(--md-default-fg-color--light);
   text-align: right;
   margin-top: 2px;
   letter-spacing: 0.06em;
@@ -795,7 +795,7 @@ Manila currently only has 2 runways that intersect each other.
 }
 .rwy-schedule .rs-rwy-type {
   font-size: 0.65rem;
-  color: var(--md-default-fg-color--lighter);
+  color: var(--md-default-fg-color--light);
   margin-top: 2px;
 }
 
@@ -865,7 +865,7 @@ Manila currently only has 2 runways that intersect each other.
   justify-content: space-between;
   font-family: var(--md-code-font, monospace);
   font-size: 0.6rem;
-  color: var(--md-default-fg-color--lighter);
+  color: var(--md-default-fg-color--light);
 }
 
 .rwy-schedule .rs-status-grid {
@@ -1425,7 +1425,7 @@ APP will then issue your arrival clearance including the type of approach to exp
     If APP **did not** give you any turns after you have passed the last waypoint on your routing, maintain your present heading.
 
 Below is the mandatory speed restrictions when under vectors by approach.
-<p style="color: red; font-style: italic; font-weight: bold; text-align: center;">Please follow the following table unless instructed by ATC.</p>
+<p style="color: #c62828; font-style: italic; font-weight: bold; text-align: center;">Please follow the following table unless instructed by ATC.</p>
 
 <table>
   <thead>

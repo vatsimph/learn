@@ -17,11 +17,11 @@ Start typing an abbreviation or a word from its meaning to filter the list.
   padding: 10px 13px; border-radius: 8px; border: 1px solid var(--md-default-fg-color--lightest);
   background: var(--md-code-bg-color); color: var(--md-default-fg-color);
 }
-.gl-search:focus { outline: none; border-color: #8c7804; }
+.gl-search:focus { outline: none; border-color: var(--md-typeset-a-color); }
 .gl-count { font-size: 0.72rem; color: var(--md-default-fg-color--light); margin: 0.4rem 0 0.2rem; letter-spacing: 0.03em; }
 .gl-group { margin-top: 0.6rem; }
 .gl-letter {
-  font-size: 0.72rem; font-weight: 800; letter-spacing: 0.08em; color: #8c7804;
+  font-size: 0.72rem; font-weight: 800; letter-spacing: 0.08em; color: var(--md-typeset-a-color);
   border-bottom: 1px solid var(--md-default-fg-color--lightest); padding: 0.3rem 0 0.2rem; margin-bottom: 0.2rem;
 }
 .gl-row { display: grid; grid-template-columns: 7.5rem 1fr; gap: 0.5rem 1rem; padding: 0.3rem 0.2rem; align-items: baseline; }

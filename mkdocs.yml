@@ -13,9 +13,27 @@ exclude_docs: |
 plugins:
   - search
   - awesome-pages
+  # the Updates section: one file per post in docs/updates/posts (copy one from post-templates/)
+  - blog:
+      blog_dir: updates
+      blog_toc: true
+      post_date_format: long
+      post_url_date_format: yyyy
+      post_url_format: "{slug}"
+      post_excerpt: required
+      archive: true
+      archive_date_format: MMMM yyyy
+      archive_url_date_format: yyyy/MM
+      pagination_per_page: 8
+      categories_allowed:
+        - AIRAC Updates
+        - Temporary Instructions
+        - Notices
+  - tags
   - git-revision-date-localized:
       exclude:
         - index.md
+        - updates/*
   - mike
   - glightbox
   
@@ -26,8 +44,11 @@ hooks:
 
 extra_javascript:
   - https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js
+  - javascripts/a11y.js
+  - javascripts/theme.js
   - javascripts/embeds.js
   - javascripts/charts.js
+  - javascripts/airspace.js
   - javascripts/metar.js
 
 # Configuration
@@ -39,9 +60,19 @@ theme:
     annotation: material/arrow-right-circle
   custom_dir: overrides
   palette:
+    # the switch in the header; a visitor's choice is remembered. The dark colours are in stylesheets/vatphil.css
     - scheme: vatphil
       primary: 
       accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      primary: 
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
   logo: assets/img/vatphil-wlogo.png
   favicon: assets/img/favicon.ico
   features:

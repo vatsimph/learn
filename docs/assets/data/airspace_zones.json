@@ -1,7 +1,7 @@
 {
-"_about": "Airspace Explorer zones. CTR = polygon from 2612.ese; ATZ/AAZ = 5 NM circles. Coords from 2612.sct [AIRPORT]; freq from VoiceChannels.txt. Covers every staffable VATPHIL airport.",
-"airac": "2612",
-"generated": "2026-12-10T00:23:49Z",
+"_about": "Airspace Explorer zones. CTR = polygon from 2613.ese; ATZ/AAZ = 5 NM circles. Coords from 2613.sct [AIRPORT]; freq from VoiceChannels.txt. Covers every staffable VATPHIL airport.",
+"airac": "2613",
+"generated": "2026-12-27T20:36:12Z",
 "zones": [
 {
 "icao": "RPLB",
@@ -2876,7 +2876,7 @@
 "lower": "SFC",
 "upper": "1500 FT",
 "unit": "Laguindingan Approach",
-"freq": "125.500",
+"freq": "122.300",
 "brief": "../mindanao/RPMY/"
 },
 {
@@ -4011,7 +4011,7 @@
 "lower": "SFC",
 "upper": "2000 FT",
 "unit": "Tuguegarao Radio",
-"freq": "122.800",
+"freq": "122.805",
 "brief": "../luzon/RPUT/"
 },
 {

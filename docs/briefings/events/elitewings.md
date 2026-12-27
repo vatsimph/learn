@@ -233,7 +233,7 @@ APP will then issue your arrival clearance including the type of approach to exp
 
 ## Visual Approach Chart
 
-<iframe src="../../../assets/pdfs/RPVP%20VPT.pdf" width="100%" height="600px" style="border:none;"></iframe>
+<iframe title="Visual Approach Chart (PDF)" src="../../../assets/pdfs/RPVP%20VPT.pdf" width="100%" height="600px" style="border:none;"></iframe>
 
 [^1]: Vertical limit of FL150 can be increased to a maximum of FL200.
 [^2]: Visual Manoeuvring with Prescribed Tracks
