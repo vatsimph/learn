@@ -27,15 +27,15 @@ tags:
 
 ## Upadate
 
-| Where                                           | What changed                                                                           | Who it affects        |
-| ----------------------------------------------- | -------------------------------------------------------------------------------------- | --------------------- |
-| **Cauayan (RPUY)**                              | Class D control zone, Tower and Approach, RNP SIDs, STARs and approach, VFR area chart | Everyone              |
-| **Laguindingan (RPMY)**                         | Approach is now **122.300**; taxiways **A** and **B**                                  | Everyone              |
-| **Bicol (RPLK)**                                | RNP charts for both runways, VFR area chart                                            | Pilots                |
-| **Tuguegarao (RPUT)**                           | RNP approaches to both runways, VFR area chart                                         | Pilots                |
-| **Sangley (RPLS), Naga (RPUN), Tambler (RPMR)** | VFR area charts                                                                        | VFR pilots            |
-| **Mactan (RPVM)**                               | VFR helicopter chart                                                                   | Helicopters           |
-| **Manila FIR (RPHI)**                           | IMTA 3 split into **3A** and **3B**, larger IMTA 4                                     | Traffic east of Luzon |
+| Where                                           | What changed                                                                           |
+| ----------------------------------------------- | -------------------------------------------------------------------------------------- |
+| **Cauayan (RPUY)**                              | Class D control zone, Tower and Approach, RNP SIDs, STARs and approach, VFR area chart |
+| **Laguindingan (RPMY)**                         | Approach is now **122.300**; taxiways **A** and **B**                                  |
+| **Bicol (RPLK)**                                | RNP charts for both runways, VFR area chart                                            |
+| **Tuguegarao (RPUT)**                           | RNP approaches to both runways, VFR area chart                                         |
+| **Sangley (RPLS), Naga (RPUN), Tambler (RPMR)** | VFR area charts                                                                        |
+| **Mactan (RPVM)**                               | VFR helicopter chart                                                                   |
+| **Manila FIR (RPHI)**                           | IMTA 3 split into **3A** and **3B**, larger IMTA 4                                     |
 
 !!! tip "Before you connect"
 
